@@ -32,6 +32,14 @@ python evaluate_release.py --seed 42 --split validation --device cuda --precisio
 
 默认下载原v1.0.0的三个最佳学生和两个教师权重，逐个校验大小与SHA。CUDA/BF16与CPU/FP32属于不同数值口径。
 
+报告主结果取三个种子的`two_view.accuracy`均值与样本标准差，分别为96.71%和0.12个百分点。对应的官方测试批量为128：
+
+```powershell
+foreach ($seed in 42,17,73) {
+    python evaluate_release.py --seed $seed --split test --device cuda --precision bfloat16 --batch-size 128 --output "outputs/seed${seed}_test.json"
+}
+```
+
 需要对照端点时按组获取，默认命令不会下载所有历史权重：
 
 ```powershell
