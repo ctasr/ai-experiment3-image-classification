@@ -1,0 +1,26 @@
+{
+  "role": "portable input contract; separate from historical whole-workspace assertions",
+  "frozen_source_manifest": "results_mobile_refinement/source_manifest.json",
+  "config": "configs_mobile_refinement/constant_schedule_seed42.json",
+  "config_sha256": "8d7a7045eb506f41488837621ae0cc01ea376363c4bcd83ed9d564c3902544a9",
+  "data_sha256": {
+    "dataset_manifest.json": "fcde007c02057463cc73e6024bcb2759a656e222e2f46219c3a5a75265013360",
+    "normalization.json": "9582053fe89152dc5e78472cf4e1e20832bfafb48f539c5903e051b639955455",
+    "splits/train_validation_seed42.json": "65b2461b3b2f1150516885f32fe224edfed12925b203b1fa8ed305329f4644ce"
+  },
+  "pretrained_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "pretrained_url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+  "raw_result": "runs/mobile_refinement/constant_schedule_seed42/result.json",
+  "raw_history": "runs/mobile_refinement/constant_schedule_seed42/history.csv",
+  "raw_environment": "runs/mobile_refinement/constant_schedule_seed42/environment.json",
+  "evidence_sha256": {
+    "results_mobile_refinement/source_manifest.json": "2c16c062fc2c2c6ec3f1efdb312dc953ee3c54edb7d00363816ee5498763bf71",
+    "results_mobile_refinement/plan.json": "65c84354724d151b0ff57d8778be6b677a9d9e98297aad096ec173d71d0cb645",
+    "runs/mobile_refinement/constant_schedule_seed42/result.json": "3076d23c29a1ee3a6d2b6e8db737ca6621ae5a853038f405da6dff9b6d5e41d5",
+    "runs/mobile_refinement/constant_schedule_seed42/history.csv": "b4d0072427267ff0c1d424d51998a4023f60337044b24de0bbdf9f07ea880805",
+    "runs/mobile_refinement/constant_schedule_seed42/environment.json": "c97bd0e6cbaa24ac870cdd0b69a7d6776991006f54acf4569b103bb5507d4535"
+  },
+  "existing_cosine_result": "results_mobile_transfer/training_results.json",
+  "scope": "MobileNetV3-Small pretrained, seed42, 60 epochs, identical 5-epoch warmup; cosine92.56% versus constant-after-warmup88.94%. No new test evaluation or additional seeds.",
+  "replacement_of_legacy_assertions": "The new wrapper checks these frozen sources, fixed data and V1 weights instead of requiring unrelated old reports, old checkpoints and historical run trees. It does not change loss, ordering, optimizer, scheduler or resume arithmetic."
+}

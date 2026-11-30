@@ -1,0 +1,17 @@
+{
+  "role": "posthoc read-only feasibility audit, not actual early-stopped training",
+  "rules": {
+    "minimum_epochs": 80,
+    "patience": [
+      20,
+      40
+    ],
+    "improvement": "validation accuracy increases, or ties with lower hard CE"
+  },
+  "rule_origin": "same two rules already used in results/early_stopping_replay.json; not selected by these240 results",
+  "inputs": "all three original horizon240 validation histories; no test/external data",
+  "decision": "Do not add real early-stop retraining solely to cover an optional example when replay shows no epochs saved or degraded validation. Do not claim replay wall time as actual measured savings.",
+  "new_training": 0,
+  "new_inference": 0,
+  "report_body_written": false
+}

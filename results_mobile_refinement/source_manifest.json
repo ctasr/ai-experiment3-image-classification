@@ -1,0 +1,19 @@
+{
+  "plan_sha256": "65c84354724d151b0ff57d8778be6b677a9d9e98297aad096ec173d71d0cb645",
+  "source_sha256": {
+    "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+    "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+    "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+    "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+    "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+    "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+    "mobile_transfer_study/common.py": "714245914f304b11632563785bac9064cf8f9f070580fdf18741ecb526126923",
+    "mobile_transfer_study/models.py": "e4425ee681824053010544afdeb61bf31802905e8ee5b88dfe22c10ce3251401",
+    "mobile_transfer_study/train.py": "5afb95dfb7c40993c1630048f05d48fa2f635c9ffa4aa525a2f55f1a8d491150",
+    "mobile_refinement_study/common.py": "3efdd88d3a1d35312caa96fe2e4070e475bb074f0d8f3cc53d54433bcb9de2e7",
+    "mobile_refinement_study/models.py": "448cb537a1129a74218cfb705a3845189275524f2448ed928cea6e2eafaebb57",
+    "mobile_refinement_study/train.py": "8ac2cee831b0cdd9c2ff2a71fcc66c5b0508a41779a882b96f920dafc1bee544"
+  },
+  "source_count": 12,
+  "identity": "Mobile original9 + refinement common/models/train; not other source12packages"
+}

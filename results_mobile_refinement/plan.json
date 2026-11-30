@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "created_at": "2026-11-12T20:06:36+08:00",
+  "authorization": "用户要求继续上述有限尝试，并每20分钟汇报",
+  "purpose": "Separate controlled evidence for fine-tuning and post-warmup scheduler, not arbitrary architecture search",
+  "report_paused": true,
+  "baseline_formal_completed": 141,
+  "first_cases": [
+    {
+      "case": "slow_backbone",
+      "config": {
+        "architecture": "mobilenet_v3_small",
+        "width": 32,
+        "attention": false,
+        "dropout": 0.2,
+        "augmentation": true,
+        "cutout": 0,
+        "label_smoothing": 0.0,
+        "optimizer": "sgd",
+        "learning_rate": 0.003,
+        "weight_decay": 0.002,
+        "batch_size": 128,
+        "epochs": 60,
+        "warmup_epochs": 5,
+        "seed": 42,
+        "amp": true,
+        "patience": 0,
+        "model": "transfer",
+        "image_size": 96,
+        "mix": "none",
+        "pretrained": true,
+        "head_only": false,
+        "backbone_ratio": 0.1
+      },
+      "difference": "backbone_ratio1->.1 only; final new classifier retains .003"
+    },
+    {
+      "case": "constant_schedule",
+      "config": {
+        "architecture": "mobilenet_v3_small",
+        "width": 32,
+        "attention": false,
+        "dropout": 0.2,
+        "augmentation": true,
+        "cutout": 0,
+        "label_smoothing": 0.0,
+        "optimizer": "sgd",
+        "learning_rate": 0.003,
+        "weight_decay": 0.002,
+        "batch_size": 128,
+        "epochs": 60,
+        "warmup_epochs": 5,
+        "seed": 42,
+        "amp": true,
+        "patience": 0,
+        "model": "transfer",
+        "image_size": 96,
+        "mix": "none",
+        "pretrained": true,
+        "head_only": false,
+        "backbone_ratio": 1.0,
+        "lr_schedule": "constant_after_warmup"
+      },
+      "difference": "post-warmup cosine->constant only; identical5epoch warmup"
+    }
+  ],
+  "baseline": "Original MobileNet pretrained42 full60; new reference17/73 only if a candidate passes",
+  "unchanged": "45k/5k split, MobileNetV3Small V1,96input, B128,60epochs,warm5,SGDmomentum.9/Nesterov,wd.002,crop/flip,hardCE,noKD",
+  "pretrained_identity": {
+    "url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+    "path": "data\\pretrained\\mobile_transfer\\mobilenet_v3_small-047dcff4.pth",
+    "sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+    "published_sha256_prefix": "047dcff4",
+    "prefix_verified": true,
+    "enum": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+    "original_classes": 1000,
+    "role": "Only pretrained cases load these parameters; random cases do not"
+  },
+  "initial_gate": "gain>=.002 validation accuracy AND hardCE change<=0; both first cases run fully regardless of interim outcome",
+  "candidate_selection": "Among passing42 cases choose highest validation accuracy then lowest CE then fixed case order; never combine interventions",
+  "repeats": "Only selected candidate AND unchanged reference, seeds17 and73 each60; both fixed pairs completed after seed42 gate",
+  "confirmation_gate": "mean accuracy gain>=.002 AND mean CE change<=0 AND >=2nonnegative gains",
+  "conditional_test": "Only after3seed support lock6weights/configs/training+evaluation sources, single original official10k forward; same42 repeat inference",
+  "conditional_reproduction": "Selected42 from scratch full60; exactbest/last, optimizer/scheduler/RNG and every non-timing history value",
+  "maximum_new_formal_runs": 6,
+  "maximum_full_reproductions": 1,
+  "mandatory_first_runs": 2,
+  "estimated_awake_hours_first_stage": [
+    1.5,
+    2
+  ],
+  "estimated_awake_hours_if_all_triggered": [
+    4,
+    5
+  ],
+  "preflight": "old-wrapper full45k5k first3 weights/sharedmetrics parity; each changedcase full45k5k3 continuous/resume plus actual60 pilot8 crosswarmup; CPU LR/group/RNG/SGD checks",
+  "visuals": "all60curves with bothactualLRgroups, rawbest/last45k5kfit,CM/allclasses,bothcorrected/newerrors,conditionalimageCI,wallcost/pauses; actualmanualreviewrequired",
+  "exclusions": [
+    "old240schedulerqueue",
+    "EMA",
+    "stopCutMix",
+    "extraarchitecture/LRgrid",
+    "jointintervention",
+    "test-guidedchoice",
+    "retiredCIFAR10.1"
+  ],
+  "limits": "Fixed reused validation and selected models; screening is not independent confirmation or optimization ceiling. Constant schedule isolates decay after shared warmup, not all scheduler designs. No actual early-stop experiment in this scope.",
+  "power_guard": "D:\\当代人工智能\\tmp\\experiment3_mobile_refinement_power_guard",
+  "completion_marker": "results_mobile_refinement/notification_complete.json"
+}
