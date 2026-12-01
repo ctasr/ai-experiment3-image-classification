@@ -2,7 +2,7 @@
 
 固定宽32残差学生、160轮、45k/5k划分、种子42/17/73，比较两种目标：A先预测两张当前裁剪图再按CutMix实际面积混合概率；B直接预测学生实际看到的CutMix图。其余配置相同，教师为固定Teacher42的两个模型、各含原图与水平翻转，共四份未校准概率。
 
-训练直接调用仓库冻结的Source10循环。适配器仅路由数据、教师权重与独立输出，新增源码身份另列；新checkpoint不冒充旧Source10。选点为完整160轮验证准确率最高、CE较低、首次完全并列的BEST。没有官方测试入口，也不改变历史筛选结论。
+训练直接调用仓库冻结的Source10循环。适配器仅路由数据、教师权重与独立输出，新检查点另行记录适配器源码身份。选点为完整160轮验证准确率最高、CE较低、首次完全并列的BEST。没有官方测试入口，也不改变历史筛选结论。
 
 `evidence/index.json`索引原始三种子验证数值。`original_validation_analysis.json`为原文件逐字节副本，没有合并或改写原始实验记录。查看数值及CPU检查：
 
@@ -23,7 +23,7 @@ python -m contributions.alignment.train @inputs --output-dir C:/runs/alignment-r
 python -m contributions.alignment.check gpu-proof --continuous-root C:/runs/alignment-cont3 --resumed-root C:/runs/alignment-resume3 --output C:/runs/alignment-gpu-proof.json
 ```
 
-这只是A/B各前三轮的GPU连续/恢复预检，使用完整45k/5k与原160轮调度，包含末批200训练样本。通过后才能完整训练；该短检不等于完整复现或所有GPU设备的证明。CPU检查不冒充GPU通过。
+这只是A/B各前三轮的GPU连续/恢复预检，使用完整45k/5k与原160轮调度，包含末批200训练样本。完整训练须通过该GPU预检；短检只核验本机连续训练与断点恢复的一致性，不能替代完整160轮复现。
 
 ```powershell
 python -m contributions.alignment.train @inputs --output-dir C:/runs/alignment-full --seeds 42 17 73 --preflight-proof C:/runs/alignment-gpu-proof.json

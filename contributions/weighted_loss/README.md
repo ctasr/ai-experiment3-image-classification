@@ -20,7 +20,7 @@ python -m contributions.weighted_loss.preflight --output outputs/cpu_preflight.j
 python -m contributions.weighted_loss.train --mode weighted_single --seed 42 --data-dir path/to/data --teacher-cutmix path/to/cutmix/best.pt --teacher-transfer path/to/transfer/best.pt --imagenet-weights path/to/resnet18-f37072fd.pth --output-dir outputs/weighted_single
 ```
 
-将`--mode`及`--output-dir`同时改为`confidence_mass`可运行独立对照。三个配置位于`configs/`，仅`--seed`可在42、17、73间改变。GPU预检可用`--pilot-samples 456 --stop-after 3`，其权重不能冒充正式45k训练。正式训练可用`--stop-after 8`分段核验，再对同目录运行原命令接续；全程仍按240轮调度。
+将`--mode`及`--output-dir`同时改为`confidence_mass`可运行独立对照。三个配置位于`configs/`，仅`--seed`可在42、17、73间改变。GPU预检可用`--pilot-samples 456 --stop-after 3`，预检权重不用于正式45k训练的结果比较。正式训练可用`--stop-after 8`分段核验，再对同目录运行原命令接续；全程仍按240轮调度。
 
 每组输出位于`OUTPUT_DIR/runs/MODE_seedSEED/`，包括配置、逐轮记录、每批输入/教师目标校验和、BEST与完整LAST断点及来源回执。断点包含优化器、调度器和全部训练RNG。训练通过调用方数据路径加载原45k/5k划分，不读取官方测试批次，不拟合温度。`train_kd`随模式分别表示完整KL、完整KL加条件项或逐图系数加权KL，三者不能当作同一种训练指标。
 

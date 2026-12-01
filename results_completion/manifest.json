@@ -1137,11 +1137,16 @@
     },
     {
       "destination": "results_completion/weighted_precision.json",
-      "sha256": "be3e4c1ea7da323240e1664416131264a628eb8d66102da80baa34b50e13e447",
-      "bytes": 2201,
-      "role": "derived_historical_official_precision_dictionary",
-      "original_source_sha256": null,
-      "selected_fields": null,
+      "sha256": "13ad342f10ffce44abd767bb4bf1842c70f9e970703032054a409fbd202c567c",
+      "bytes": 4792,
+      "role": "derived_historical_official_precision_and_group_statistics",
+      "original_source_sha256": "8bfc847bf7a00ee86b9e7072bdde1b837cc35292879b0b84d317838bbe49fd28",
+      "selected_fields": [
+        "/joint/original/accuracy",
+        "/joint/original/CE_CPU_FP64_descriptive",
+        "/joint/candidate/accuracy",
+        "/joint/candidate/CE_CPU_FP64_descriptive"
+      ],
       "reading_entry": false
     },
     {
@@ -1183,8 +1188,8 @@
     },
     {
       "destination": "results_completion/README.md",
-      "sha256": "a976a105b5e4f343720d7818637e6613735982a8f731330649a8b8d57a77c3dc",
-      "bytes": 2558,
+      "sha256": "e3c1eec0ed262a18e5bd81abb95b728408f844e25331470e80071b044edd7478",
+      "bytes": 2555,
       "role": "short_scientific_reading_entry",
       "original_source_sha256": null,
       "selected_fields": null,

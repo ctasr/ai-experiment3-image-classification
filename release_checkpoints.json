@@ -250,7 +250,6 @@
   },
   "explanation_references": {
     "publication_state": "published",
-    "publication_note": "No URL/tag is assigned to these four new reference assets until publication has actually completed. The existing five v1.0.0 checkpoints remain unchanged.",
     "entries": [
       {
         "path": "artifacts/explanation_references/legacy42_pixel_free_arrays.npz",

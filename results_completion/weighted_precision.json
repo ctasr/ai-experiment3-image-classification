@@ -48,6 +48,79 @@
         -0.22333333333333338,
         0.12666666666666665
       ]
+    },
+    "official_test_group_statistics": {
+      "source_statistics_sha256": "8bfc847bf7a00ee86b9e7072bdde1b837cc35292879b0b84d317838bbe49fd28",
+      "endpoint": "LAST240",
+      "evaluation_population": "original official 10000 test images",
+      "training_seeds": [
+        42,
+        17,
+        73
+      ],
+      "prediction": "single original image, not two-view",
+      "logits_policy": "FP32 storage derived from BF16/B256 single-view network calls",
+      "accuracy_unit": "fraction",
+      "NLL_unit": "nats; descriptive float64 from stored logits, separate from native BF16 CE",
+      "groups": {
+        "original": {
+          "accuracy": {
+            "source_pointer": "/joint/original/accuracy",
+            "value": {
+              "values_by_seed42_17_73": [
+                0.9642,
+                0.9655,
+                0.9649
+              ],
+              "mean": 0.9648666666666667,
+              "sample_SD_n3": 0.0006506407098648103,
+              "n_training_seeds": 3
+            }
+          },
+          "FP64_NLL": {
+            "source_pointer": "/joint/original/CE_CPU_FP64_descriptive",
+            "value": {
+              "values_by_seed42_17_73": [
+                0.1815353616876594,
+                0.18343856988881957,
+                0.19508125548596772
+              ],
+              "mean": 0.18668506235414886,
+              "sample_SD_n3": 0.007333320850361177,
+              "n_training_seeds": 3
+            }
+          }
+        },
+        "weighted_single": {
+          "accuracy": {
+            "source_pointer": "/joint/candidate/accuracy",
+            "value": {
+              "values_by_seed42_17_73": [
+                0.9638,
+                0.9641,
+                0.9654
+              ],
+              "mean": 0.9644333333333334,
+              "sample_SD_n3": 0.0008504900548115707,
+              "n_training_seeds": 3
+            }
+          },
+          "FP64_NLL": {
+            "source_pointer": "/joint/candidate/CE_CPU_FP64_descriptive",
+            "value": {
+              "values_by_seed42_17_73": [
+                0.17941908291345807,
+                0.17147505370228497,
+                0.18885143498644313
+              ],
+              "mean": 0.17991519053406205,
+              "sample_SD_n3": 0.008698807315461502,
+              "n_training_seeds": 3
+            }
+          }
+        }
+      },
+      "transformation": "Exact four aggregate-statistics subtree selection; no inference, new resampling, rounding or source-file modification"
     }
   },
   "no_new_resampling_or_inference": true

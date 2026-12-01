@@ -2,14 +2,14 @@
 
 | 内容 | 数值 | 图 |
 |---|---|---|
-| 完整训练与拟合 | [结果](clean/summary.json) | [科学图](clean/figures/) |
-| 增强与架构比较 | [结果](controlled/summary.json) | [科学图](controlled/figures/) |
-| 损失与显式系数对照 | [结果](mass/summary.json) | [科学图](mass/figures/) |
-| 全验证集解释 | [结果](explanation/summary.json) | [科学图](explanation/figures/) |
-| 第二划分确认 | [结果](crosssplit/summary.json) | [科学图](crosssplit/figures/) |
-| 固定外部确认 | [结果](external/summary.json) | [科学图](external/figures/) |
+| 完整训练与拟合 | [结果](clean/summary.json) | [图表](clean/figures/) |
+| 增强与架构比较 | [结果](controlled/summary.json) | [图表](controlled/figures/) |
+| 损失与显式系数对照 | [结果](mass/summary.json) | [图表](mass/figures/) |
+| 全验证集解释 | [结果](explanation/summary.json) | [图表](explanation/figures/) |
+| 第二划分确认 | [结果](crosssplit/summary.json) | [图表](crosssplit/figures/) |
+| 固定外部确认 | [结果](external/summary.json) | [图表](external/figures/) |
 
-[逐轮记录与配置索引](cases.json) · [指标精度说明](weighted_precision.json)
+[逐轮记录与配置索引](cases.json) · [损失测试结果与指标精度](weighted_precision.json)
 
 各history文件保留完整逐轮数据，summary与cases注明来源SHA及字段。native BF16硬标签CE与FP64描述性NLL分别列出，区间对应其原指标。
 

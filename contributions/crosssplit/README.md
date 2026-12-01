@@ -30,6 +30,6 @@ python -m contributions.crosssplit.run gate --help
 
 流程为`prepare`→教师预检与`gate`→两教师正式训练→`lock-teachers`→学生预检与`gate`→六组显式正式训练→`evaluate`。正式运行名固定为`main`，没有自动启动全部训练的入口。模型、原始逐轮记录、输入核对、来源SHA和分析均写入有标记的专用`crosssplit...`目录，旧研究目录不能作为输出。
 
-`evaluate`仅评估固定LAST的原图45k/5k，输出准确率、硬标签CE、混淆矩阵、每类准确率和可配对的5k缓存。缓存中的逐图FP32 CE与原生批次平均CE分别保留，末位舍入差异不混作方法收益。完成程序不代表图表与科学检查已经全部完成。
+`evaluate`仅评估固定LAST的原图45k/5k，输出准确率、硬标签CE、混淆矩阵、每类准确率和可配对的5k缓存。缓存中的逐图FP32 CE与原生批次平均CE分别保留，末位舍入差异不混作方法收益。输出结果及相应图表需人工核查。
 
 `objective_metadata.json`记录实际完整目标与`train_kd`定义：标准方法为完整KL，weighted方法为完整KL加条件项。基础core生成的通用说明另存为`objective_metadata_base_core.json`，原始训练源码保持不变。
