@@ -12,7 +12,7 @@ import sys
 import urllib.request
 
 ROOT=Path(__file__).resolve().parent
-GROUPS=('alignment-best','kl-last','weighted-last','budget-best','confidence-mass','references')
+GROUPS=('alignment-best','alignment240-best','kl-last','weighted-last','budget-best','confidence-mass','references')
 def digest(path):
     with Path(path).open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def destination(relative):

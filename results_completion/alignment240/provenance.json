@@ -1,0 +1,614 @@
+{
+  "schema": "alignment240_public_provenance_v1",
+  "derived_sanitized": true,
+  "transformation": "Selected scientific fields and relative-path substitutions; original private records remain unchanged. No original-byte claim for summary/provenance/README/verifier.",
+  "original_logical_identifiers_are_not_files_shipped_in_this_delta": true,
+  "original_inputs": [
+    {
+      "logical_id": "private_study/plan.json",
+      "sha256": "7dd056b6cddc429a9d6507221d6e1c82d59f2a2842e7c8dc766bbc59d9c2c40b"
+    },
+    {
+      "logical_id": "private_study/source_manifest.json",
+      "sha256": "9b2dd714d1cd3ce66aedc03f6b58af6d3f5c983e773d4b596de28e7febe3dfa0"
+    },
+    {
+      "logical_id": "private_study/analysis.py",
+      "sha256": "deccbe243f2604da051f5d5600376abbd9aec47c56aced0c5e28c6258b699ab0"
+    },
+    {
+      "logical_id": "private_study/results/analysis/validation_compare_three_seed.json",
+      "sha256": "61c979d4ea2ff9e8f5728cd95ad5b350f90440bd04b1c4ab0683a827677f1de3"
+    },
+    {
+      "logical_id": "private_study/results/analysis/finalization_three_seed.json",
+      "sha256": "6cc3376acf2843d7dd999df8f29660151624b65c301cf99a8ecca13520ba871d"
+    },
+    {
+      "logical_id": "private_study/results/analysis_confirmation.json",
+      "sha256": "30b25125855ee151efb1437d037c0e798661b21b8481688c57737459a896d7da"
+    },
+    {
+      "logical_id": "private_study/results/input_identity.json",
+      "sha256": "acbf6e3e67c6fa1a3ca046a3ade9cfbc5f77e95675ae741c22fc1e5bb70d2378"
+    },
+    {
+      "logical_id": "results_horizon/source_manifest.json",
+      "sha256": "859a91f3d04890e08d11db24778e3f9ff2371801ae4c56ac78c1df69d2f4d7ed"
+    }
+  ],
+  "json_pointer_bindings": {
+    "summary/mean_delta": {
+      "source": "private_study/results/analysis/validation_compare_three_seed.json",
+      "json_pointer": "/mean_delta"
+    },
+    "summary/mean_raw_native_CE_delta": {
+      "source": "private_study/results/analysis/validation_compare_three_seed.json",
+      "json_pointer": "/mean_raw_native_CE_delta"
+    },
+    "summary/conditional_ci95": {
+      "source": "private_study/results/analysis/validation_compare_three_seed.json",
+      "json_pointer": "/conditional_ci95"
+    },
+    "summary/gate": {
+      "source": "private_study/results/analysis/validation_compare_three_seed.json",
+      "json_pointer": "/gate"
+    },
+    "summary/statistics": {
+      "source": "private_study/results/analysis/validation_compare_three_seed.json",
+      "json_pointer": "/statistics"
+    },
+    "summary/per_seed": {
+      "source": "private_study/results/analysis/validation_compare_three_seed.json",
+      "json_pointer": "/per_seed",
+      "transformation": "Scientific values selected unchanged; file references substituted and local cache records omitted."
+    },
+    "summary/protocol": {
+      "source": "private_study/plan.json",
+      "json_pointers": [
+        "/question",
+        "/methods",
+        "/only_changed_training_factor",
+        "/fixed",
+        "/primary_evaluation",
+        "/secondary_actual_pipeline",
+        "/advance_seed42",
+        "/confirm_three_seeds",
+        "/statistics",
+        "/test_policy",
+        "/negative_policy"
+      ]
+    },
+    "summary/clean_BEST_raw_fit": {
+      "source": "private_study/results/analysis/finalization_three_seed.json",
+      "json_pointer": "/clean_BEST_raw_fit",
+      "transformation": "Select scalar train fit and gaps; omit duplicate validation matrices and cache paths."
+    }
+  },
+  "byte_preserved_files": [
+    {
+      "public_path": "runs/alignment240/A_seed42/config.json",
+      "original_logical_id": "private_study/runs/A_seed42/config.json",
+      "sha256": "0a119ec49b89627b9b3ac436dfce51fe19d068a2182ab836073e881cd594c871",
+      "bytes": 517,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed42/result.json",
+      "original_logical_id": "private_study/runs/A_seed42/result.json",
+      "sha256": "56e9c4f67fad78d23bb294d62785c1c644a095bbb34e42b81dcedb16ef44eaf1",
+      "bytes": 872,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed42/history.csv",
+      "original_logical_id": "private_study/runs/A_seed42/history.csv",
+      "sha256": "adeb8492d560c76ce915cd005d36616641585f0dbe9c13f444fe6721a9a87e0b",
+      "bytes": 41876,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed17/config.json",
+      "original_logical_id": "private_study/runs/A_seed17/config.json",
+      "sha256": "f8f7025f721f58977658b7a6b7887b02d9c6224f7f9ad94a31154015010b0bdd",
+      "bytes": 517,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed17/result.json",
+      "original_logical_id": "private_study/runs/A_seed17/result.json",
+      "sha256": "4bde7e124f69a0ef72977ea5f5f2ee83988fdf968b2ff114ecda0debb972d338",
+      "bytes": 871,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed17/history.csv",
+      "original_logical_id": "private_study/runs/A_seed17/history.csv",
+      "sha256": "650e73c141649a0f96ef2b0380ba703e4753c85ce47f56e7c754583df18eb678",
+      "bytes": 41869,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed73/config.json",
+      "original_logical_id": "private_study/runs/A_seed73/config.json",
+      "sha256": "200fa59f6a9eb1e7fca69b681faecf24fcb1750afda5b5bc80cad15e2f9fb900",
+      "bytes": 517,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed73/result.json",
+      "original_logical_id": "private_study/runs/A_seed73/result.json",
+      "sha256": "149b8696ca3e2181a2503998924620b104d083821986bc3d47166228bf114d95",
+      "bytes": 872,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "runs/alignment240/A_seed73/history.csv",
+      "original_logical_id": "private_study/runs/A_seed73/history.csv",
+      "sha256": "49245ff177db1da021c4c3ffd80d8ff2575cc419ca562b1246932895d62100d3",
+      "bytes": 41904,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "results_completion/alignment240/paired_contrasts.csv",
+      "original_logical_id": "private_study/results/analysis/validation_compare_three_seed.csv",
+      "sha256": "6adaad5b3c140e6e1c15063c4e09f6b8306f4ef7fefdc32edc99df1aa0d997e5",
+      "bytes": 304841,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "results_completion/alignment240/figures/01_paired_validation.png",
+      "original_logical_id": "private_study/results/figures/three_seed/01_paired_validation.png",
+      "sha256": "bbceb3675c36a06b26d1115adf0f5307ad17f57acfbd0c94a6454ed9851f18b3",
+      "bytes": 183229,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "results_completion/alignment240/figures/02_curves_and_clean_fit.png",
+      "original_logical_id": "private_study/results/figures/three_seed/02_curves_and_clean_fit.png",
+      "sha256": "d29330f4ced194a666d941e246919d42afa114ef91bd94c663283111430428bd",
+      "bytes": 363239,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "results_completion/alignment240/figures/03_confusion_and_classes.png",
+      "original_logical_id": "private_study/results/figures/three_seed/03_confusion_and_classes.png",
+      "sha256": "cc2061301a739e6110199e243136383bf4f1df22034e734bf49c59f40dccae18",
+      "bytes": 247858,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "results_completion/alignment240/figures/04_fixed_error_examples.png",
+      "original_logical_id": "private_study/results/figures/three_seed/04_fixed_error_examples.png",
+      "sha256": "f30ad92e1eecf8c8cd41ad2ebe1e3457c240ff82da69bc365f67746b88916fd3",
+      "bytes": 131379,
+      "byte_preserved": true
+    },
+    {
+      "public_path": "results_completion/alignment240/figures/05_cost_and_pauses.png",
+      "original_logical_id": "private_study/results/figures/three_seed/05_cost_and_pauses.png",
+      "sha256": "4f37c9916972545ad214196ef8b38a9904f5c87ed2ee94cd9eb33ac04f63620c",
+      "bytes": 205508,
+      "byte_preserved": true
+    }
+  ],
+  "existing_B_records_referenced_not_copied": [
+    {
+      "path": "runs/horizon/horizon240_seed42/result.json",
+      "sha256": "37ccbe0763887a112eae0e7820d89be16c8b6579b8046e2664c37770f0d003c3",
+      "copied": false
+    },
+    {
+      "path": "runs/horizon/horizon240_seed42/history.csv",
+      "sha256": "0e8d0ecfb1639c9e74f50a35b19308d67098a93b32d9b374228b9f9131c2db91",
+      "copied": false
+    },
+    {
+      "path": "runs/horizon/repeat_horizon240_seed17/result.json",
+      "sha256": "1c02d6563c19b732486780dee59a04249dd48c9f814bd5581c133624fd433275",
+      "copied": false
+    },
+    {
+      "path": "runs/horizon/repeat_horizon240_seed17/history.csv",
+      "sha256": "b472bab0fd87f304f5efe3b0dfb4e329fb186731f3c0786bc6e7d93e9ecffb99",
+      "copied": false
+    },
+    {
+      "path": "runs/horizon/repeat_horizon240_seed73/result.json",
+      "sha256": "550ee62887ed4c76742b20ec14747ad86ae8efffc3f255ae64c9f00af30ffda2",
+      "copied": false
+    },
+    {
+      "path": "runs/horizon/repeat_horizon240_seed73/history.csv",
+      "sha256": "c6c684daf708c5777e4dd1a68dd87294cea2b37c3706710e8abcb65077ffc005",
+      "copied": false
+    }
+  ],
+  "original_B_config_reference": "Published result.json#/config; no standalone publicB config.json is invented.",
+  "checkpoint_kernel_identity": {
+    "original_Source12": {
+      "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+      "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+      "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+      "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+      "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+      "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+      "distillation/train.py": "ef693c8f3fc825edc7cf4263e753375865e6679cfa6634281a48f9e110b84a4e",
+      "distillation/targets.py": "0257eb83f910956f46a66a095babcdb9c041a1c5d286edf11cca2e81a79e62c9",
+      "aligned_distillation/teacher.py": "c5673974b5d2e515b71b09f3ed96a462e1d14b1842bc9dba171fc43b85dd796f",
+      "aligned_distillation/train.py": "6ddc87b920a2f6f41002ad32f289e437bcbd570fe67533328d09994cda81ae56",
+      "capacity_study/train.py": "2f40654217813beda929bbc92575ebec272e78adf072c4d66a60fa7735c0bf75",
+      "horizon_study/train.py": "9ac78b60fa2f47fc3be04141991f2e68ab251abc44e6424775abc760cea415ea"
+    },
+    "A_BEST_CPU_checked": {
+      "A_seed42": {
+        "checkpoint_sha256": "b9dd2b64763296183208781c2b7259e928223d11560afc3364b5dca56a8ffcf4",
+        "checkpoint_bytes": 9811135,
+        "epoch": 237,
+        "stored_source_count": 12,
+        "stored_source_sha256_equals_original_Source12": true
+      },
+      "A_seed17": {
+        "checkpoint_sha256": "efc461118408b6c000afc2ed344694e7ea115d3696c89bedaed9611a17e3ece9",
+        "checkpoint_bytes": 9811135,
+        "epoch": 240,
+        "stored_source_count": 12,
+        "stored_source_sha256_equals_original_Source12": true
+      },
+      "A_seed73": {
+        "checkpoint_sha256": "b29c534edfbe0dc575ef6c72894efa27942d5a815ea00e96d44838d704e3e502",
+        "checkpoint_bytes": 9811135,
+        "epoch": 225,
+        "stored_source_count": 12,
+        "stored_source_sha256_equals_original_Source12": true
+      }
+    },
+    "stored_A_checkpoint_source_sha256_contains_original12_only": true,
+    "private_wrapper_identity_bound_separately": true,
+    "checkpoints_not_modified_or_copied_to_Git": true
+  },
+  "original_A_run_wrapper_bindings": {
+    "A_seed42": {
+      "original": {
+        "logical_id": "private_study/runs/A_seed42/run_identity.json",
+        "sha256": "1f6cf60a69376d4c3318a4f3cb3fe109fc969d39a8f59223827b55dedc51b398"
+      },
+      "selected_fields": {
+        "plan_sha256": "7dd056b6cddc429a9d6507221d6e1c82d59f2a2842e7c8dc766bbc59d9c2c40b",
+        "source_manifest_sha256": "9b2dd714d1cd3ce66aedc03f6b58af6d3f5c983e773d4b596de28e7febe3dfa0",
+        "input_identity_sha256": "acbf6e3e67c6fa1a3ca046a3ade9cfbc5f77e95675ae741c22fc1e5bb70d2378",
+        "engine_source_sha256": "71a31629d62e80f5f28b1ae2d5ffd0470645a2b47a1a4185ab7e15e15fd9cdd6",
+        "run_id": "A_seed42",
+        "preflight_only": false,
+        "reference_BASE_MIXED": false,
+        "legacy_checkpoint_source12_is_kernel_identity_not_complete_new_artifact_provenance": true
+      }
+    },
+    "A_seed17": {
+      "original": {
+        "logical_id": "private_study/runs/A_seed17/run_identity.json",
+        "sha256": "125ff89532e60ce9c5fea80f66ab8f420fbd730afb67163b9adc4853460fe249"
+      },
+      "selected_fields": {
+        "plan_sha256": "7dd056b6cddc429a9d6507221d6e1c82d59f2a2842e7c8dc766bbc59d9c2c40b",
+        "source_manifest_sha256": "9b2dd714d1cd3ce66aedc03f6b58af6d3f5c983e773d4b596de28e7febe3dfa0",
+        "input_identity_sha256": "acbf6e3e67c6fa1a3ca046a3ade9cfbc5f77e95675ae741c22fc1e5bb70d2378",
+        "engine_source_sha256": "71a31629d62e80f5f28b1ae2d5ffd0470645a2b47a1a4185ab7e15e15fd9cdd6",
+        "run_id": "A_seed17",
+        "preflight_only": false,
+        "reference_BASE_MIXED": false,
+        "legacy_checkpoint_source12_is_kernel_identity_not_complete_new_artifact_provenance": true
+      }
+    },
+    "A_seed73": {
+      "original": {
+        "logical_id": "private_study/runs/A_seed73/run_identity.json",
+        "sha256": "205749b6cd474bd6242c3521a46f57395e0710241d2e6c8bac64d1087c481422"
+      },
+      "selected_fields": {
+        "plan_sha256": "7dd056b6cddc429a9d6507221d6e1c82d59f2a2842e7c8dc766bbc59d9c2c40b",
+        "source_manifest_sha256": "9b2dd714d1cd3ce66aedc03f6b58af6d3f5c983e773d4b596de28e7febe3dfa0",
+        "input_identity_sha256": "acbf6e3e67c6fa1a3ca046a3ade9cfbc5f77e95675ae741c22fc1e5bb70d2378",
+        "engine_source_sha256": "71a31629d62e80f5f28b1ae2d5ffd0470645a2b47a1a4185ab7e15e15fd9cdd6",
+        "run_id": "A_seed73",
+        "preflight_only": false,
+        "reference_BASE_MIXED": false,
+        "legacy_checkpoint_source12_is_kernel_identity_not_complete_new_artifact_provenance": true
+      }
+    }
+  },
+  "scientific_scope": {
+    "overall_confirmed": false,
+    "new_official_test_executed": false,
+    "full_A42_reproduction_executed": false,
+    "skipped_stage_metrics_not_fabricated": true
+  },
+  "delivery_files": [
+    {
+      "path": "results_completion/alignment240/figures/01_paired_validation.png",
+      "sha256": "bbceb3675c36a06b26d1115adf0f5307ad17f57acfbd0c94a6454ed9851f18b3",
+      "bytes": 183229
+    },
+    {
+      "path": "results_completion/alignment240/figures/02_curves_and_clean_fit.png",
+      "sha256": "d29330f4ced194a666d941e246919d42afa114ef91bd94c663283111430428bd",
+      "bytes": 363239
+    },
+    {
+      "path": "results_completion/alignment240/figures/03_confusion_and_classes.png",
+      "sha256": "cc2061301a739e6110199e243136383bf4f1df22034e734bf49c59f40dccae18",
+      "bytes": 247858
+    },
+    {
+      "path": "results_completion/alignment240/figures/04_fixed_error_examples.png",
+      "sha256": "f30ad92e1eecf8c8cd41ad2ebe1e3457c240ff82da69bc365f67746b88916fd3",
+      "bytes": 131379
+    },
+    {
+      "path": "results_completion/alignment240/figures/05_cost_and_pauses.png",
+      "sha256": "4f37c9916972545ad214196ef8b38a9904f5c87ed2ee94cd9eb33ac04f63620c",
+      "bytes": 205508
+    },
+    {
+      "path": "results_completion/alignment240/paired_contrasts.csv",
+      "sha256": "6adaad5b3c140e6e1c15063c4e09f6b8306f4ef7fefdc32edc99df1aa0d997e5",
+      "bytes": 304841
+    },
+    {
+      "path": "results_completion/alignment240/README.md",
+      "sha256": "87837bcf83485319ea58601c8abc3b061189fb3ce16942a5937661fa2e52342f",
+      "bytes": 2367
+    },
+    {
+      "path": "results_completion/alignment240/summary.json",
+      "sha256": "1aa98b6422d43f7a94a50dfb110a050260fda8a56f1c39640344fb970f0540c3",
+      "bytes": 73050
+    },
+    {
+      "path": "results_completion/alignment240/verify_results.py",
+      "sha256": "721f2b4c4f8dd01543bfc67e20824cc34186e0a1f60b4dadbf166d07c86e3422",
+      "bytes": 9215
+    },
+    {
+      "path": "runs/alignment240/A_seed17/config.json",
+      "sha256": "f8f7025f721f58977658b7a6b7887b02d9c6224f7f9ad94a31154015010b0bdd",
+      "bytes": 517
+    },
+    {
+      "path": "runs/alignment240/A_seed17/history.csv",
+      "sha256": "650e73c141649a0f96ef2b0380ba703e4753c85ce47f56e7c754583df18eb678",
+      "bytes": 41869
+    },
+    {
+      "path": "runs/alignment240/A_seed17/result.json",
+      "sha256": "4bde7e124f69a0ef72977ea5f5f2ee83988fdf968b2ff114ecda0debb972d338",
+      "bytes": 871
+    },
+    {
+      "path": "runs/alignment240/A_seed42/config.json",
+      "sha256": "0a119ec49b89627b9b3ac436dfce51fe19d068a2182ab836073e881cd594c871",
+      "bytes": 517
+    },
+    {
+      "path": "runs/alignment240/A_seed42/history.csv",
+      "sha256": "adeb8492d560c76ce915cd005d36616641585f0dbe9c13f444fe6721a9a87e0b",
+      "bytes": 41876
+    },
+    {
+      "path": "runs/alignment240/A_seed42/result.json",
+      "sha256": "56e9c4f67fad78d23bb294d62785c1c644a095bbb34e42b81dcedb16ef44eaf1",
+      "bytes": 872
+    },
+    {
+      "path": "runs/alignment240/A_seed73/config.json",
+      "sha256": "200fa59f6a9eb1e7fca69b681faecf24fcb1750afda5b5bc80cad15e2f9fb900",
+      "bytes": 517
+    },
+    {
+      "path": "runs/alignment240/A_seed73/history.csv",
+      "sha256": "49245ff177db1da021c4c3ffd80d8ff2575cc419ca562b1246932895d62100d3",
+      "bytes": 41904
+    },
+    {
+      "path": "runs/alignment240/A_seed73/result.json",
+      "sha256": "149b8696ca3e2181a2503998924620b104d083821986bc3d47166228bf114d95",
+      "bytes": 872
+    }
+  ],
+  "provenance_self_hash_policy": "Recorded externally by the preparation receipt or enclosing final publication manifest; no impossible self-hash claim.",
+  "checkpoint_asset_group": {
+    "manifest": "release_checkpoints.json",
+    "name": "alignment240-best",
+    "manifest_json_pointer": "/checkpoint_groups/alignment240-best",
+    "endpoint": "BEST",
+    "entries": [
+      {
+        "asset": "student-alignment240-A-cropmix-seed42-BEST.pt",
+        "path": "runs/alignment240/A_seed42/best.pt",
+        "seed": 42,
+        "epoch": 237,
+        "sha256": "b9dd2b64763296183208781c2b7259e928223d11560afc3364b5dca56a8ffcf4",
+        "bytes": 9811135,
+        "expected_config": {
+          "architecture": "resnet20",
+          "width": 48,
+          "attention": false,
+          "dropout": 0.2,
+          "augmentation": true,
+          "cutout": 0,
+          "label_smoothing": 0.0,
+          "optimizer": "sgd",
+          "learning_rate": 0.1,
+          "weight_decay": 0.0005,
+          "batch_size": 256,
+          "epochs": 240,
+          "warmup_epochs": 5,
+          "seed": 42,
+          "amp": true,
+          "patience": 0,
+          "model": "cifar",
+          "image_size": 32,
+          "mix": "cutmix",
+          "mix_alpha": 0.5,
+          "distill_alpha": 0.25,
+          "distill_temperature": 1.0,
+          "alignment": "crop_mix"
+        },
+        "expected_training_sources_id": "original_Source12",
+        "normalization": {
+          "source": "fixed 45000 training images only",
+          "split_sha256": "65b2461b3b2f1150516885f32fe224edfed12925b203b1fa8ed305329f4644ce",
+          "mean": [
+            0.49135083843954247,
+            0.482068151977805,
+            0.44654978128404144
+          ],
+          "std": [
+            0.24713241326460864,
+            0.24362119242746907,
+            0.26172141897844114
+          ]
+        },
+        "expected_training_sources": {
+          "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+          "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+          "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+          "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+          "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+          "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+          "distillation/train.py": "ef693c8f3fc825edc7cf4263e753375865e6679cfa6634281a48f9e110b84a4e",
+          "distillation/targets.py": "0257eb83f910956f46a66a095babcdb9c041a1c5d286edf11cca2e81a79e62c9",
+          "aligned_distillation/teacher.py": "c5673974b5d2e515b71b09f3ed96a462e1d14b1842bc9dba171fc43b85dd796f",
+          "aligned_distillation/train.py": "6ddc87b920a2f6f41002ad32f289e437bcbd570fe67533328d09994cda81ae56",
+          "capacity_study/train.py": "2f40654217813beda929bbc92575ebec272e78adf072c4d66a60fa7735c0bf75",
+          "horizon_study/train.py": "9ac78b60fa2f47fc3be04141991f2e68ab251abc44e6424775abc760cea415ea"
+        }
+      },
+      {
+        "asset": "student-alignment240-A-cropmix-seed17-BEST.pt",
+        "path": "runs/alignment240/A_seed17/best.pt",
+        "seed": 17,
+        "epoch": 240,
+        "sha256": "efc461118408b6c000afc2ed344694e7ea115d3696c89bedaed9611a17e3ece9",
+        "bytes": 9811135,
+        "expected_config": {
+          "architecture": "resnet20",
+          "width": 48,
+          "attention": false,
+          "dropout": 0.2,
+          "augmentation": true,
+          "cutout": 0,
+          "label_smoothing": 0.0,
+          "optimizer": "sgd",
+          "learning_rate": 0.1,
+          "weight_decay": 0.0005,
+          "batch_size": 256,
+          "epochs": 240,
+          "warmup_epochs": 5,
+          "seed": 17,
+          "amp": true,
+          "patience": 0,
+          "model": "cifar",
+          "image_size": 32,
+          "mix": "cutmix",
+          "mix_alpha": 0.5,
+          "distill_alpha": 0.25,
+          "distill_temperature": 1.0,
+          "alignment": "crop_mix"
+        },
+        "expected_training_sources_id": "original_Source12",
+        "normalization": {
+          "source": "fixed 45000 training images only",
+          "split_sha256": "65b2461b3b2f1150516885f32fe224edfed12925b203b1fa8ed305329f4644ce",
+          "mean": [
+            0.49135083843954247,
+            0.482068151977805,
+            0.44654978128404144
+          ],
+          "std": [
+            0.24713241326460864,
+            0.24362119242746907,
+            0.26172141897844114
+          ]
+        },
+        "expected_training_sources": {
+          "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+          "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+          "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+          "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+          "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+          "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+          "distillation/train.py": "ef693c8f3fc825edc7cf4263e753375865e6679cfa6634281a48f9e110b84a4e",
+          "distillation/targets.py": "0257eb83f910956f46a66a095babcdb9c041a1c5d286edf11cca2e81a79e62c9",
+          "aligned_distillation/teacher.py": "c5673974b5d2e515b71b09f3ed96a462e1d14b1842bc9dba171fc43b85dd796f",
+          "aligned_distillation/train.py": "6ddc87b920a2f6f41002ad32f289e437bcbd570fe67533328d09994cda81ae56",
+          "capacity_study/train.py": "2f40654217813beda929bbc92575ebec272e78adf072c4d66a60fa7735c0bf75",
+          "horizon_study/train.py": "9ac78b60fa2f47fc3be04141991f2e68ab251abc44e6424775abc760cea415ea"
+        }
+      },
+      {
+        "asset": "student-alignment240-A-cropmix-seed73-BEST.pt",
+        "path": "runs/alignment240/A_seed73/best.pt",
+        "seed": 73,
+        "epoch": 225,
+        "sha256": "b29c534edfbe0dc575ef6c72894efa27942d5a815ea00e96d44838d704e3e502",
+        "bytes": 9811135,
+        "expected_config": {
+          "architecture": "resnet20",
+          "width": 48,
+          "attention": false,
+          "dropout": 0.2,
+          "augmentation": true,
+          "cutout": 0,
+          "label_smoothing": 0.0,
+          "optimizer": "sgd",
+          "learning_rate": 0.1,
+          "weight_decay": 0.0005,
+          "batch_size": 256,
+          "epochs": 240,
+          "warmup_epochs": 5,
+          "seed": 73,
+          "amp": true,
+          "patience": 0,
+          "model": "cifar",
+          "image_size": 32,
+          "mix": "cutmix",
+          "mix_alpha": 0.5,
+          "distill_alpha": 0.25,
+          "distill_temperature": 1.0,
+          "alignment": "crop_mix"
+        },
+        "expected_training_sources_id": "original_Source12",
+        "normalization": {
+          "source": "fixed 45000 training images only",
+          "split_sha256": "65b2461b3b2f1150516885f32fe224edfed12925b203b1fa8ed305329f4644ce",
+          "mean": [
+            0.49135083843954247,
+            0.482068151977805,
+            0.44654978128404144
+          ],
+          "std": [
+            0.24713241326460864,
+            0.24362119242746907,
+            0.26172141897844114
+          ]
+        },
+        "expected_training_sources": {
+          "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+          "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+          "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+          "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+          "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+          "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+          "distillation/train.py": "ef693c8f3fc825edc7cf4263e753375865e6679cfa6634281a48f9e110b84a4e",
+          "distillation/targets.py": "0257eb83f910956f46a66a095babcdb9c041a1c5d286edf11cca2e81a79e62c9",
+          "aligned_distillation/teacher.py": "c5673974b5d2e515b71b09f3ed96a462e1d14b1842bc9dba171fc43b85dd796f",
+          "aligned_distillation/train.py": "6ddc87b920a2f6f41002ad32f289e437bcbd570fe67533328d09994cda81ae56",
+          "capacity_study/train.py": "2f40654217813beda929bbc92575ebec272e78adf072c4d66a60fa7735c0bf75",
+          "horizon_study/train.py": "9ac78b60fa2f47fc3be04141991f2e68ab251abc44e6424775abc760cea415ea"
+        }
+      }
+    ],
+    "historical_B_teacher_group_unchanged": true
+  }
+}

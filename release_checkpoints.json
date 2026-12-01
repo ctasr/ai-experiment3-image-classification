@@ -2756,6 +2756,257 @@
         }
       ],
       "downloaded_by_default": false
+    },
+    "alignment240-best": {
+      "inputs_ready": true,
+      "publication_state": "published",
+      "tag": "alignment240-validation-v1",
+      "entries": [
+        {
+          "asset": "student-alignment240-A-cropmix-seed42-BEST.pt",
+          "path": "runs/alignment240/A_seed42/best.pt",
+          "seed": 42,
+          "epoch": 237,
+          "sha256": "b9dd2b64763296183208781c2b7259e928223d11560afc3364b5dca56a8ffcf4",
+          "bytes": 9811135,
+          "expected_config": {
+            "architecture": "resnet20",
+            "width": 48,
+            "attention": false,
+            "dropout": 0.2,
+            "augmentation": true,
+            "cutout": 0,
+            "label_smoothing": 0.0,
+            "optimizer": "sgd",
+            "learning_rate": 0.1,
+            "weight_decay": 0.0005,
+            "batch_size": 256,
+            "epochs": 240,
+            "warmup_epochs": 5,
+            "seed": 42,
+            "amp": true,
+            "patience": 0,
+            "model": "cifar",
+            "image_size": 32,
+            "mix": "cutmix",
+            "mix_alpha": 0.5,
+            "distill_alpha": 0.25,
+            "distill_temperature": 1.0,
+            "alignment": "crop_mix"
+          },
+          "normalization": {
+            "source": "fixed 45000 training images only",
+            "split_sha256": "65b2461b3b2f1150516885f32fe224edfed12925b203b1fa8ed305329f4644ce",
+            "mean": [
+              0.49135083843954247,
+              0.482068151977805,
+              0.44654978128404144
+            ],
+            "std": [
+              0.24713241326460864,
+              0.24362119242746907,
+              0.26172141897844114
+            ]
+          },
+          "expected_training_sources": {
+            "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+            "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+            "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+            "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+            "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+            "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+            "distillation/train.py": "ef693c8f3fc825edc7cf4263e753375865e6679cfa6634281a48f9e110b84a4e",
+            "distillation/targets.py": "0257eb83f910956f46a66a095babcdb9c041a1c5d286edf11cca2e81a79e62c9",
+            "aligned_distillation/teacher.py": "c5673974b5d2e515b71b09f3ed96a462e1d14b1842bc9dba171fc43b85dd796f",
+            "aligned_distillation/train.py": "6ddc87b920a2f6f41002ad32f289e437bcbd570fe67533328d09994cda81ae56",
+            "capacity_study/train.py": "2f40654217813beda929bbc92575ebec272e78adf072c4d66a60fa7735c0bf75",
+            "horizon_study/train.py": "9ac78b60fa2f47fc3be04141991f2e68ab251abc44e6424775abc760cea415ea"
+          },
+          "source_file_bindings": {
+            "train.py": "train.py",
+            "data.py": "data.py",
+            "models.py": "models.py",
+            "prepare_data.py": "prepare_data.py",
+            "extensions/train.py": "extensions/train.py",
+            "extensions/models.py": "extensions/models.py",
+            "distillation/train.py": "distillation/train.py",
+            "distillation/targets.py": "distillation/targets.py",
+            "aligned_distillation/teacher.py": "aligned_distillation/teacher.py",
+            "aligned_distillation/train.py": "aligned_distillation/train.py",
+            "capacity_study/train.py": "capacity_study/train.py",
+            "horizon_study/train.py": "horizon_study/train.py"
+          },
+          "expected_provenance_sources": {
+            "alignment240-public-provenance": "4202ea189f89b385505d668526449406412a0ca2b985c3130943a055ee170ad2"
+          },
+          "provenance_source_file_bindings": {
+            "alignment240-public-provenance": "results_completion/alignment240/provenance.json"
+          }
+        },
+        {
+          "asset": "student-alignment240-A-cropmix-seed17-BEST.pt",
+          "path": "runs/alignment240/A_seed17/best.pt",
+          "seed": 17,
+          "epoch": 240,
+          "sha256": "efc461118408b6c000afc2ed344694e7ea115d3696c89bedaed9611a17e3ece9",
+          "bytes": 9811135,
+          "expected_config": {
+            "architecture": "resnet20",
+            "width": 48,
+            "attention": false,
+            "dropout": 0.2,
+            "augmentation": true,
+            "cutout": 0,
+            "label_smoothing": 0.0,
+            "optimizer": "sgd",
+            "learning_rate": 0.1,
+            "weight_decay": 0.0005,
+            "batch_size": 256,
+            "epochs": 240,
+            "warmup_epochs": 5,
+            "seed": 17,
+            "amp": true,
+            "patience": 0,
+            "model": "cifar",
+            "image_size": 32,
+            "mix": "cutmix",
+            "mix_alpha": 0.5,
+            "distill_alpha": 0.25,
+            "distill_temperature": 1.0,
+            "alignment": "crop_mix"
+          },
+          "normalization": {
+            "source": "fixed 45000 training images only",
+            "split_sha256": "65b2461b3b2f1150516885f32fe224edfed12925b203b1fa8ed305329f4644ce",
+            "mean": [
+              0.49135083843954247,
+              0.482068151977805,
+              0.44654978128404144
+            ],
+            "std": [
+              0.24713241326460864,
+              0.24362119242746907,
+              0.26172141897844114
+            ]
+          },
+          "expected_training_sources": {
+            "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+            "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+            "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+            "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+            "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+            "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+            "distillation/train.py": "ef693c8f3fc825edc7cf4263e753375865e6679cfa6634281a48f9e110b84a4e",
+            "distillation/targets.py": "0257eb83f910956f46a66a095babcdb9c041a1c5d286edf11cca2e81a79e62c9",
+            "aligned_distillation/teacher.py": "c5673974b5d2e515b71b09f3ed96a462e1d14b1842bc9dba171fc43b85dd796f",
+            "aligned_distillation/train.py": "6ddc87b920a2f6f41002ad32f289e437bcbd570fe67533328d09994cda81ae56",
+            "capacity_study/train.py": "2f40654217813beda929bbc92575ebec272e78adf072c4d66a60fa7735c0bf75",
+            "horizon_study/train.py": "9ac78b60fa2f47fc3be04141991f2e68ab251abc44e6424775abc760cea415ea"
+          },
+          "source_file_bindings": {
+            "train.py": "train.py",
+            "data.py": "data.py",
+            "models.py": "models.py",
+            "prepare_data.py": "prepare_data.py",
+            "extensions/train.py": "extensions/train.py",
+            "extensions/models.py": "extensions/models.py",
+            "distillation/train.py": "distillation/train.py",
+            "distillation/targets.py": "distillation/targets.py",
+            "aligned_distillation/teacher.py": "aligned_distillation/teacher.py",
+            "aligned_distillation/train.py": "aligned_distillation/train.py",
+            "capacity_study/train.py": "capacity_study/train.py",
+            "horizon_study/train.py": "horizon_study/train.py"
+          },
+          "expected_provenance_sources": {
+            "alignment240-public-provenance": "4202ea189f89b385505d668526449406412a0ca2b985c3130943a055ee170ad2"
+          },
+          "provenance_source_file_bindings": {
+            "alignment240-public-provenance": "results_completion/alignment240/provenance.json"
+          }
+        },
+        {
+          "asset": "student-alignment240-A-cropmix-seed73-BEST.pt",
+          "path": "runs/alignment240/A_seed73/best.pt",
+          "seed": 73,
+          "epoch": 225,
+          "sha256": "b29c534edfbe0dc575ef6c72894efa27942d5a815ea00e96d44838d704e3e502",
+          "bytes": 9811135,
+          "expected_config": {
+            "architecture": "resnet20",
+            "width": 48,
+            "attention": false,
+            "dropout": 0.2,
+            "augmentation": true,
+            "cutout": 0,
+            "label_smoothing": 0.0,
+            "optimizer": "sgd",
+            "learning_rate": 0.1,
+            "weight_decay": 0.0005,
+            "batch_size": 256,
+            "epochs": 240,
+            "warmup_epochs": 5,
+            "seed": 73,
+            "amp": true,
+            "patience": 0,
+            "model": "cifar",
+            "image_size": 32,
+            "mix": "cutmix",
+            "mix_alpha": 0.5,
+            "distill_alpha": 0.25,
+            "distill_temperature": 1.0,
+            "alignment": "crop_mix"
+          },
+          "normalization": {
+            "source": "fixed 45000 training images only",
+            "split_sha256": "65b2461b3b2f1150516885f32fe224edfed12925b203b1fa8ed305329f4644ce",
+            "mean": [
+              0.49135083843954247,
+              0.482068151977805,
+              0.44654978128404144
+            ],
+            "std": [
+              0.24713241326460864,
+              0.24362119242746907,
+              0.26172141897844114
+            ]
+          },
+          "expected_training_sources": {
+            "train.py": "b6a27472e0ad3d1480adb9b6cd406dac3b9a82f0aef573ce35a49c56c3edaa41",
+            "data.py": "0454c07123dbaebdfd00bce49424876b6b0e35c96508bd55cfcdabb3707e91f1",
+            "models.py": "1bd12501959241afcfb3cb7a521245640762cc1ff9f4850a4bb752611e8847c9",
+            "prepare_data.py": "6709d5c2d1c65c5f2443abd6fd860a37f58e053ccc51285af190bf994bcea0d3",
+            "extensions/train.py": "d941c90caed79e02477955ff50238c55f131c8ccae752d615abf893758cb221f",
+            "extensions/models.py": "301150e4c6a77085b7bcb594d219b7dd12c54d91dfdfe7cfa9bfce9770545514",
+            "distillation/train.py": "ef693c8f3fc825edc7cf4263e753375865e6679cfa6634281a48f9e110b84a4e",
+            "distillation/targets.py": "0257eb83f910956f46a66a095babcdb9c041a1c5d286edf11cca2e81a79e62c9",
+            "aligned_distillation/teacher.py": "c5673974b5d2e515b71b09f3ed96a462e1d14b1842bc9dba171fc43b85dd796f",
+            "aligned_distillation/train.py": "6ddc87b920a2f6f41002ad32f289e437bcbd570fe67533328d09994cda81ae56",
+            "capacity_study/train.py": "2f40654217813beda929bbc92575ebec272e78adf072c4d66a60fa7735c0bf75",
+            "horizon_study/train.py": "9ac78b60fa2f47fc3be04141991f2e68ab251abc44e6424775abc760cea415ea"
+          },
+          "source_file_bindings": {
+            "train.py": "train.py",
+            "data.py": "data.py",
+            "models.py": "models.py",
+            "prepare_data.py": "prepare_data.py",
+            "extensions/train.py": "extensions/train.py",
+            "extensions/models.py": "extensions/models.py",
+            "distillation/train.py": "distillation/train.py",
+            "distillation/targets.py": "distillation/targets.py",
+            "aligned_distillation/teacher.py": "aligned_distillation/teacher.py",
+            "aligned_distillation/train.py": "aligned_distillation/train.py",
+            "capacity_study/train.py": "capacity_study/train.py",
+            "horizon_study/train.py": "horizon_study/train.py"
+          },
+          "expected_provenance_sources": {
+            "alignment240-public-provenance": "4202ea189f89b385505d668526449406412a0ca2b985c3130943a055ee170ad2"
+          },
+          "provenance_source_file_bindings": {
+            "alignment240-public-provenance": "results_completion/alignment240/provenance.json"
+          }
+        }
+      ],
+      "provenance": "Three actualA BEST crop_mix controls from the fixed48/240 validation study. The accuracy confirmation gate failed. Stored checkpoint kernel identity is originalSource12; the execution wrapper is bound separately in the public provenance."
     }
   }
 }

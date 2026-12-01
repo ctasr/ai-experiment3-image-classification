@@ -4,6 +4,7 @@
 |---|---|---|
 | 完整训练与拟合 | [结果](clean/summary.json) | [图表](clean/figures/) |
 | 增强与架构比较 | [结果](controlled/summary.json) | [图表](controlled/figures/) |
+| 宽48/240目标对齐 | [结果与复核](alignment240/README.md) | [图表](alignment240/figures/) |
 | 损失与显式系数对照 | [结果](mass/summary.json) | [图表](mass/figures/) |
 | 全验证集解释 | [结果](explanation/summary.json) | [图表](explanation/figures/) |
 | 第二划分确认 | [结果](crosssplit/summary.json) | [图表](crosssplit/figures/) |

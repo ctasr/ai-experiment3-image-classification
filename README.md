@@ -5,7 +5,7 @@
 | 内容 | 入口 |
 |---|---|
 | 模型、训练与数据 | [models.py](models.py)、[train.py](train.py)、[data.py](data.py) |
-| 目标对齐比较 | [运行说明](contributions/alignment/README.md) |
+| 目标对齐比较 | [宽32/160](contributions/alignment/README.md) · [宽48/240](contributions/alignment240/README.md) |
 | 损失比较 | [运行说明](contributions/weighted_loss/README.md) |
 | 两视图解释与遮挡 | [运行说明](contributions/full_explanation/README.md) |
 | 增强与架构比较 | [训练配置](contributions/controlled_training.json) · [结果](results_completion/controlled/summary.json) |
@@ -50,7 +50,7 @@ python download_checkpoints.py --references-only --data-dir data
 python download_checkpoints.py --verify-sources
 ```
 
-可选组：`alignment-best`、`kl-last`、`weighted-last`、`budget-best`、`confidence-mass`、`references`。组名、种子、BEST/LAST端点和来源见`release_checkpoints.json`。种子42解释参考由无像素资产和本地训练数据重建，完整SHA必须等于原缓存。
+可选组：`alignment-best`、`alignment240-best`、`kl-last`、`weighted-last`、`budget-best`、`confidence-mass`、`references`。组名、种子、BEST/LAST端点和来源见`release_checkpoints.json`。种子42解释参考由无像素资产和本地训练数据重建，完整SHA必须等于原缓存。
 
 历史来源副本只用于字节核对。旧Source10/15/16权重不能混入当前源码续训；其他历史方案仍按对应配置从头训练。
 
