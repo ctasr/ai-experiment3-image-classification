@@ -1,13 +1,13 @@
 # CIFAR-10图像分类实验
 
-比较自建CNN与残差网络，研究数据增强、教师目标对齐和损失设计。固定训练/验证划分为45000/5000张，测试使用官方10000张。
+比较自建CNN与残差网络，研究数据增强、教师目标对齐和损失设计。固定训练/验证划分为45000/5000张，测试使用官方10000张。主成绩为96.71%（三种子均值，样本标准差0.12个百分点），来自原KL宽48模型完整240轮的验证BEST权重，以及原图与水平翻转图的概率平均。损失与解释研究分别评价，不叠加到该成绩。
 
 | 内容 | 入口 |
 |---|---|
 | 模型、训练与数据 | [models.py](models.py)、[train.py](train.py)、[data.py](data.py) |
-| 目标对齐比较 | [宽32、160轮](contributions/alignment/README.md)、[宽48、240轮](contributions/alignment240/README.md) |
-| 损失比较 | [运行说明](contributions/weighted_loss/README.md) |
-| 两视图解释与遮挡 | [随机窗对照](contributions/full_explanation/README.md)、[解释方法对照](contributions/joint_explanation/README.md) |
+| 教师目标与实际输入对齐 | [宽32、160轮](contributions/alignment/README.md) · [宽48、240轮](contributions/alignment240/README.md) · [结果](results_completion/alignment240/summary.json) · [图](results_completion/alignment240/figures/01_paired_validation.png) |
+| 双来源损失比较 | [运行说明](contributions/weighted_loss/README.md) · [结果](results_completion/mass/summary.json) · [图](results_completion/mass/figures/04_per_class_and_paired_intervals.png) |
+| 两视图解释与遮挡 | [随机窗对照](contributions/full_explanation/README.md) · [解释方法对照](contributions/joint_explanation/README.md) · [结果](results_completion/joint_explanation/summary.json) · [图](results_completion/joint_explanation/figures/joint_explanation_fixed_comparison.png) |
 | 增强与架构比较 | [训练配置](contributions/controlled_training.json) · [结果](results_completion/controlled/summary.json) |
 | MobileNet调度对照 | [运行说明](contributions/mobile_scheduler/README.md) |
 | 早停离线回放 | [规则](results_early_stopping/plan.json) · [结果](results_early_stopping/replay.json) |
@@ -34,7 +34,7 @@ python evaluate_release.py --seed 42 --split validation --device cuda --precisio
 
 默认下载原v1.0.0的三个最佳学生和两个教师权重，逐个校验大小与SHA。CUDA/BF16与CPU/FP32属于不同数值口径。
 
-报告主结果取三个种子的`two_view.accuracy`均值与样本标准差，分别为96.71%和0.12个百分点。对应的官方测试批量为128：
+以下官方测试使用批量128，各次输出的`two_view.accuracy`按三个种子求均值与样本标准差：
 
 ```powershell
 foreach ($seed in 42,17,73) {
