@@ -1,0 +1,547 @@
+{
+  "schema": "joint_explanation_paired_analysis_v1",
+  "method_order": [
+    "joint",
+    "single_original_probability",
+    "branch_relu_sum"
+  ],
+  "seeds": [
+    42,
+    17,
+    73
+  ],
+  "unique_images": 5000,
+  "statistical_unit": "one image after averaging the three frozen seeds",
+  "primary": [
+    {
+      "name": "joint_minus_single_original_probability",
+      "control": "single_original_probability",
+      "mean": 0.006043526638190572,
+      "ci95": [
+        0.0050047555652454785,
+        0.0070855087310374544
+      ],
+      "ci97_5_bonferroni": [
+        0.004855590659089113,
+        0.007242748677334167
+      ],
+      "per_seed_mean": {
+        "42": 0.0055622304019052535,
+        "17": 0.007085169463977217,
+        "73": 0.005483180048689246
+      },
+      "per_image_sign_counts": {
+        "positive": 2721,
+        "zero_exact": 40,
+        "negative": 2239
+      },
+      "gate_checks": {
+        "mean_positive": true,
+        "bonferroni_97_5_lower_positive": true,
+        "all_seed_means_nonnegative": true
+      },
+      "passes_prespecified_gate": true
+    },
+    {
+      "name": "joint_minus_branch_relu_sum",
+      "control": "branch_relu_sum",
+      "mean": -1.7564565750459843e-05,
+      "ci95": [
+        -0.00018147345647060622,
+        0.0001554717556309576
+      ],
+      "ci97_5_bonferroni": [
+        -0.0002070979438528108,
+        0.00018381529947044339
+      ],
+      "per_seed_mean": {
+        "42": -5.813944078981876e-05,
+        "17": 5.7360464707016947e-05,
+        "73": -5.191472116857767e-05
+      },
+      "per_image_sign_counts": {
+        "positive": 33,
+        "zero_exact": 4920,
+        "negative": 47
+      },
+      "gate_checks": {
+        "mean_positive": false,
+        "bonferroni_97_5_lower_positive": false,
+        "all_seed_means_nonnegative": false
+      },
+      "passes_prespecified_gate": false
+    }
+  ],
+  "secondary_vs_existing_random": [
+    {
+      "name": "joint_minus_existing_random",
+      "method": "joint",
+      "mean": 0.04270802458848687,
+      "ci95_descriptive": [
+        0.040543143847842335,
+        0.04483660583921604
+      ],
+      "per_seed_mean": {
+        "42": 0.043725750038567074,
+        "17": 0.04429490448115457,
+        "73": 0.04010341924573895
+      },
+      "per_image_sign_counts": {
+        "positive": 3894,
+        "zero_exact": 0,
+        "negative": 1106
+      }
+    },
+    {
+      "name": "single_original_probability_minus_existing_random",
+      "method": "single_original_probability",
+      "mean": 0.0366644979502963,
+      "ci95_descriptive": [
+        0.03466718193554542,
+        0.038653650204930584
+      ],
+      "per_seed_mean": {
+        "42": 0.03816351963666182,
+        "17": 0.03720973501717736,
+        "73": 0.03462023919704971
+      },
+      "per_image_sign_counts": {
+        "positive": 3860,
+        "zero_exact": 0,
+        "negative": 1140
+      }
+    },
+    {
+      "name": "branch_relu_sum_minus_existing_random",
+      "method": "branch_relu_sum",
+      "mean": 0.042725589154237326,
+      "ci95_descriptive": [
+        0.04056205714337013,
+        0.04486156072722682
+      ],
+      "per_seed_mean": {
+        "42": 0.04378388947935689,
+        "17": 0.044237544016447555,
+        "73": 0.04015533396690753
+      },
+      "per_image_sign_counts": {
+        "positive": 3893,
+        "zero_exact": 0,
+        "negative": 1107
+      }
+    }
+  ],
+  "method_mean_drop": {
+    "joint": {
+      "mean": 0.06461071659377776,
+      "per_seed_mean": {
+        "42": 0.07062505641174503,
+        "17": 0.062370381535030904,
+        "73": 0.060836711834557355
+      }
+    },
+    "single_original_probability": {
+      "mean": 0.0585671899555872,
+      "per_seed_mean": {
+        "42": 0.06506282600983977,
+        "17": 0.055285212071053684,
+        "73": 0.05535353178586811
+      }
+    },
+    "branch_relu_sum": {
+      "mean": 0.06462828115952823,
+      "per_seed_mean": {
+        "42": 0.07068319585253484,
+        "17": 0.06231302107032388,
+        "73": 0.06088862655572593
+      }
+    }
+  },
+  "position_agreement": {
+    "joint_vs_single_original_probability": {
+      "per_seed_rate": {
+        "42": 0.1398,
+        "17": 0.1488,
+        "73": 0.16
+      },
+      "mean_seed_rate": 0.14953333333333332
+    },
+    "joint_vs_branch_relu_sum": {
+      "per_seed_rate": {
+        "42": 0.9982,
+        "17": 0.9932,
+        "73": 0.9904
+      },
+      "mean_seed_rate": 0.9939333333333332
+    },
+    "single_original_probability_vs_branch_relu_sum": {
+      "per_seed_rate": {
+        "42": 0.1404,
+        "17": 0.1498,
+        "73": 0.1634
+      },
+      "mean_seed_rate": 0.1512
+    }
+  },
+  "flat": {
+    "joint": {
+      "per_seed_count": {
+        "42": 0,
+        "17": 2,
+        "73": 3
+      },
+      "per_seed_rate": {
+        "42": 0.0,
+        "17": 0.0004,
+        "73": 0.0006
+      }
+    },
+    "single_original_probability": {
+      "per_seed_count": {
+        "42": 0,
+        "17": 3,
+        "73": 7
+      },
+      "per_seed_rate": {
+        "42": 0.0,
+        "17": 0.0006,
+        "73": 0.0014
+      }
+    },
+    "branch_relu_sum": {
+      "per_seed_count": {
+        "42": 0,
+        "17": 0,
+        "73": 3
+      },
+      "per_seed_rate": {
+        "42": 0.0,
+        "17": 0.0,
+        "73": 0.0006
+      }
+    }
+  },
+  "exact_argmax_ties": {
+    "status": "available",
+    "methods": {
+      "joint": {
+        "per_seed_images_with_tied_argmax": {
+          "42": 0,
+          "17": 3,
+          "73": 3
+        },
+        "per_seed_max_tie_count": {
+          "42": 1,
+          "17": 625,
+          "73": 625
+        },
+        "definition": "Exact number of FP32 pooled windows equal to the maximal score; flat maps remain included."
+      },
+      "single_original_probability": {
+        "per_seed_images_with_tied_argmax": {
+          "42": 0,
+          "17": 3,
+          "73": 8
+        },
+        "per_seed_max_tie_count": {
+          "42": 1,
+          "17": 625,
+          "73": 625
+        },
+        "definition": "Exact number of FP32 pooled windows equal to the maximal score; flat maps remain included."
+      },
+      "branch_relu_sum": {
+        "per_seed_images_with_tied_argmax": {
+          "42": 0,
+          "17": 3,
+          "73": 3
+        },
+        "per_seed_max_tie_count": {
+          "42": 1,
+          "17": 3,
+          "73": 625
+        },
+        "definition": "Exact number of FP32 pooled windows equal to the maximal score; flat maps remain included."
+      }
+    }
+  },
+  "old_new_joint_bridge": {
+    "per_seed": {
+      "42": {
+        "max_abs_drop_difference": 4.291534423828125e-06,
+        "max_at_official_index": 39366,
+        "mean_signed_drop_difference": -7.73477368056774e-09,
+        "mean_abs_drop_difference": 1.1675474233925343e-07,
+        "count_abs_difference_gt_2e_6": 7
+      },
+      "17": {
+        "max_abs_drop_difference": 2.592802047729492e-06,
+        "max_at_official_index": 22360,
+        "mean_signed_drop_difference": -2.8466805815696716e-09,
+        "mean_abs_drop_difference": 1.1332016438245773e-07,
+        "count_abs_difference_gt_2e_6": 11
+      },
+      "73": {
+        "max_abs_drop_difference": 2.5033950805664062e-06,
+        "max_at_official_index": 7584,
+        "mean_signed_drop_difference": 2.3897737264633177e-09,
+        "mean_abs_drop_difference": 1.0670386254787445e-07,
+        "count_abs_difference_gt_2e_6": 6
+      }
+    },
+    "max_abs_drop_difference": 4.291534423828125e-06,
+    "identity_windows_all_images": true
+  },
+  "per_true_class": {
+    "0": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.004033921309436361,
+        "joint_minus_branch_relu_sum": 2.4571448564529412e-05
+      }
+    },
+    "1": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.0015137498130400975,
+        "joint_minus_branch_relu_sum": 7.666260004043587e-06
+      }
+    },
+    "2": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.005220757637793818,
+        "joint_minus_branch_relu_sum": -0.0002560821076234182
+      }
+    },
+    "3": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.01343698562681675,
+        "joint_minus_branch_relu_sum": -0.0006780651137232779
+      }
+    },
+    "4": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.006523866134385267,
+        "joint_minus_branch_relu_sum": -9.803670520583788e-05
+      }
+    },
+    "5": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.013960660023149102,
+        "joint_minus_branch_relu_sum": 0.0003719741068780423
+      }
+    },
+    "6": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.005546680701275667,
+        "joint_minus_branch_relu_sum": 2.5781764959295593e-05
+      }
+    },
+    "7": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.00632831269626816,
+        "joint_minus_branch_relu_sum": 0.0003472290113568306
+      }
+    },
+    "8": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.0005301833525300025,
+        "joint_minus_branch_relu_sum": 0.00015868592262268066
+      }
+    },
+    "9": {
+      "n": 500,
+      "primary_mean": {
+        "joint_minus_single_original_probability": 0.003340149087210497,
+        "joint_minus_branch_relu_sum": -7.937024533748628e-05
+      }
+    }
+  },
+  "success_rule": "Both means>0; both equal-tailed 97.5% lower bounds>0; all three per-seed means>=0 for each control.",
+  "passes_prespecified_success_rule": false,
+  "verdict": "does_not_pass_prespecified_conditional_gate",
+  "statistics": {
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 20261201,
+    "rng": "numpy.default_rng/PCG64",
+    "class_order": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "stratification": "true class; preserve each class count",
+    "same_draws_for_all_contrasts": true,
+    "chunk": 200,
+    "quantile_method": "linear",
+    "ci95_quantiles": [
+      0.025,
+      0.975
+    ],
+    "ci97_5_bonferroni_quantiles": [
+      0.0125,
+      0.9875
+    ]
+  },
+  "interpretation_limits": [
+    "Conditional analysis of the fixed 5000 validation images/design and three frozen models; not 15000 independent images.",
+    "Image bootstrap does not include retraining, teacher, split, previous selection or universal coverage uncertainty.",
+    "The endpoint is fixed-target probability drop, not classification accuracy or object localization correctness.",
+    "A positive occlusion contrast does not establish causality or superiority to logit-target Grad-CAM.",
+    "single_original_probability is original-view probability Grad-CAM, not ordinary logit-target CAM.",
+    "Negative, zero, flat and tied cases are retained; no new metric, seed, window or example search."
+  ],
+  "study": "joint_explanation_fixed_comparison_20261201",
+  "plan_path": "original_J/plan.json",
+  "provenance": {
+    "plan_sha256": "2c98eb3c0728b9c07e9a1847c1dcb923717a3ef1514a10f5b476e068c8b05730",
+    "manifest_sha256": "223987adb9969b6aa326923068e3422f997b77e7378ac30463f7e0dee91b0fc9",
+    "seeds": {
+      "42": {
+        "npz_path": "original_J/output/seed42.npz",
+        "npz_sha256": "e450e4b8bed2ff2a56bd074916e90a9b15f2fcd02b7e2f8c7c9e6da46d9921dd",
+        "source_cache_path": "original_full_explanation_cache/full/seed42.npz",
+        "source_cache_sha256": "4185a406ab6cf6e911fd58890132bd8396bb5107098f26c66bbb23b6c6105a2e"
+      },
+      "17": {
+        "npz_path": "original_J/output/seed17.npz",
+        "npz_sha256": "9cc00b714ef75ccfcb6f63b28706794a7a6c6ddf74b72bae51b1b90858c59fce",
+        "source_cache_path": "original_full_explanation_cache/full/seed17.npz",
+        "source_cache_sha256": "5ef4c7f19c97ec44204689543855d5f55410791868fc18b71fafa3436e9b2cdd"
+      },
+      "73": {
+        "npz_path": "original_J/output/seed73.npz",
+        "npz_sha256": "ecc967d8f67eed48207390b73b6cf925e5b2db64e3543fc790f36dfaf4f761aa",
+        "source_cache_path": "original_full_explanation_cache/full/seed73.npz",
+        "source_cache_sha256": "afb4f62eacc3cadaf26360c75f8e7ed75680b1206a07f679460f760d85b92cb8"
+      }
+    }
+  },
+  "input_validation_passed": true,
+  "analysis_code_sha256": "80d67d5f20c8c7f2a1b7146809c6ade1e0f225520f99e3971bfda4f91c1b9337",
+  "formal_new_training_runs": 0,
+  "formal_new_official_or_external_tests": 0,
+  "derived_outputs": {
+    "paired_contrasts_csv": "paired_contrasts.csv",
+    "paired_contrasts_sha256": "849caafd7a6a2205f1e1f70f36dc7301149ec9a2bdf02e4bd307e0a00daeeb94"
+  },
+  "recorded_joint_vs_branch_same_window_counts": {
+    "per_seed_count": {
+      "42": 4991,
+      "17": 4966,
+      "73": 4952
+    },
+    "images_each_seed": 5000,
+    "total_count": 14909,
+    "total_seed_image_pairs": 15000,
+    "source": "Original per-seed compute same_position_counts, not probability differences or invented image flags."
+  },
+  "computation_verification_scope": {
+    "strict_first32_gpu_bridge_passed_all_seeds": true,
+    "strict_full5000_old_cache_q_atol2e_6_passed_all_seeds": false,
+    "per_seed": [
+      {
+        "seed": 42,
+        "n": 5000,
+        "same_position_fixedtarget_max_abs": 0.0,
+        "same_position_counts": {
+          "0_1": 699,
+          "0_2": 4991,
+          "1_2": 702
+        },
+        "joint_locations_exact_old": true,
+        "strict_first32_old_q_bridge_passed": true,
+        "first32_old_q_max_abs_all_classes": 1.1473894119262695e-06,
+        "full_old_q_max_abs_all_classes": 4.678964614868164e-06,
+        "full_old_q_atol2e_6_passed": false,
+        "cached_clean_exactly_cancels_in_primary_pairs": true
+      },
+      {
+        "seed": 17,
+        "n": 5000,
+        "same_position_fixedtarget_max_abs": 0.0,
+        "same_position_counts": {
+          "0_1": 744,
+          "0_2": 4966,
+          "1_2": 749
+        },
+        "joint_locations_exact_old": true,
+        "strict_first32_old_q_bridge_passed": true,
+        "first32_old_q_max_abs_all_classes": 3.5762786865234375e-07,
+        "full_old_q_max_abs_all_classes": 2.8461217880249023e-06,
+        "full_old_q_atol2e_6_passed": false,
+        "cached_clean_exactly_cancels_in_primary_pairs": true
+      },
+      {
+        "seed": 73,
+        "n": 5000,
+        "same_position_fixedtarget_max_abs": 0.0,
+        "same_position_counts": {
+          "0_1": 800,
+          "0_2": 4952,
+          "1_2": 817
+        },
+        "joint_locations_exact_old": true,
+        "strict_first32_old_q_bridge_passed": true,
+        "first32_old_q_max_abs_all_classes": 1.2218952178955078e-06,
+        "full_old_q_max_abs_all_classes": 2.5331974029541016e-06,
+        "full_old_q_atol2e_6_passed": false,
+        "cached_clean_exactly_cancels_in_primary_pairs": true
+      }
+    ],
+    "full_old_bridge_interpretation": "All three recorded full-data old/new all-class maxima exceed2e-6. These are retained diagnostic failures, not silently widened or replaced. The prespecified gate was first32 per seed and passed. Primary comparisons use every method recomputed in the same new layout; exact same-position outputs agree and shared old clean scores cancel exactly, so this audit accepts the matched new-method computation without claiming full old-cache numeric equivalence.",
+    "formal_forward_images": 90000,
+    "preflight_forward_images": 594,
+    "new_clean_forward_images": 0
+  },
+  "delivery_kind": "derived_sanitized_field_preservation_of_original_J_summary",
+  "not_original_file": true,
+  "original_summary_sha256": "b1d6d74511301a4059b4a91172ab21c53d8ebd6d440162ab80f68eb00dfdfeee",
+  "protocol": {
+    "fixed_target": "The existing seed42 unmasked two-view prediction class from the frozen cache, shared across seeds, never reselected after masking.",
+    "evaluation_output": "q_c = 0.5*(softmax(z_original)_c + softmax(z_flipped)_c), uncalibrated FP32, same target for every method.",
+    "methods": {
+      "joint": "ReLU(map0+map1), signed cached branch maps already aligned to original coordinates and already include each0.5 derivative factor.",
+      "single_original_probability": "ReLU(map0). This is original-view probability Grad-CAM, not ordinary logit-target Grad-CAM; the cached uniform0.5 factor cannot change an8x8 argmax window.",
+      "branch_relu_sum": "ReLU(map0)+ReLU(map1), equivalent up to a uniform positive factor to branch-ReLU then average; no per-branch normalization. This isolates moving ReLU before/after fusion."
+    },
+    "selection": {
+      "window": [
+        8,
+        8
+      ],
+      "stride": 1,
+      "argmax": "First row-major maximum of average positive response over all25x25 valid windows; preserve flat maps and all ties.",
+      "same_operator": "All three methods use the same FP32 GPU avg_pool2d under the original seed-specific runtime. Joint locations for all5000 images must exactly equal the frozen cache loc. CPU reconstruction is checked separately, never silently substituted only for one method.",
+      "no_scan": "No window-size, class, layer, normalization, metric, subset, sign-rule or seed search."
+    },
+    "occlusion": "Set the selected8x8 region to zero after original training normalization (training channel mean), then derive horizontal flip. Evaluate both views. Recompute all3 methods in one fixed layout for matched numerical treatment; no choosing the better output among old/new computations.",
+    "reference": "Existing ten same-area random windows and cached random_mean_drop are secondary descriptive references, not a new selectable comparator.",
+    "primary_endpoint": "For each control, per-image joint target-probability drop minus control target-probability drop. First average the three seed-specific differences for each image, then perform within-true-class paired image bootstrap.",
+    "statistics": {
+      "bootstrap_repetitions": 10000,
+      "bootstrap_seed": 20261201,
+      "resample_unit": "unique original validation image, jointly across all three frozen models and both contrasts",
+      "stratification": "true CIFAR10 class, preserve original per-class counts",
+      "same_draws_for_both_primary_contrasts": true,
+      "descriptive_interval": 0.95,
+      "primary_bonferroni_interval": 0.975,
+      "method": "equal-tailed percentile bootstrap conditional on the frozen models, fixed validation images/design and previous selection history; not a training/selection-adjusted or universal coverage guarantee",
+      "do_not_treat_as15000_independent": true
+    },
+    "success_rule": "Both primary mean differences>0, both97.5% bootstrap lower bounds>0, and each of the three per-seed mean differences>=0 for both controls. Otherwise report the actual conditional/mixed/negative result; no follow-on search or automatic new experiment."
+  }
+}

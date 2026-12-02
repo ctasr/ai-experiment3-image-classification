@@ -5,9 +5,9 @@
 | 内容 | 入口 |
 |---|---|
 | 模型、训练与数据 | [models.py](models.py)、[train.py](train.py)、[data.py](data.py) |
-| 目标对齐比较 | [宽32/160](contributions/alignment/README.md) · [宽48/240](contributions/alignment240/README.md) |
+| 目标对齐比较 | [宽32、160轮](contributions/alignment/README.md)、[宽48、240轮](contributions/alignment240/README.md) |
 | 损失比较 | [运行说明](contributions/weighted_loss/README.md) |
-| 两视图解释与遮挡 | [运行说明](contributions/full_explanation/README.md) |
+| 两视图解释与遮挡 | [随机窗对照](contributions/full_explanation/README.md)、[解释方法对照](contributions/joint_explanation/README.md) |
 | 增强与架构比较 | [训练配置](contributions/controlled_training.json) · [结果](results_completion/controlled/summary.json) |
 | MobileNet调度对照 | [运行说明](contributions/mobile_scheduler/README.md) |
 | 早停离线回放 | [规则](results_early_stopping/plan.json) · [结果](results_early_stopping/replay.json) |

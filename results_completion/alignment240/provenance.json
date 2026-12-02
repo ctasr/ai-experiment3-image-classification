@@ -361,8 +361,8 @@
     },
     {
       "path": "results_completion/alignment240/summary.json",
-      "sha256": "1aa98b6422d43f7a94a50dfb110a050260fda8a56f1c39640344fb970f0540c3",
-      "bytes": 73050
+      "sha256": "6339000859b3668f4d7813c2aba2fa5e37daf2eda1bbbb5d014173b139aef57c",
+      "bytes": 73014
     },
     {
       "path": "results_completion/alignment240/verify_results.py",
@@ -610,5 +610,12 @@
       }
     ],
     "historical_B_teacher_group_unchanged": true
+  },
+  "publication_metadata_update": {
+    "field": "per_seed/*/A/checkpoint/replay_asset_state",
+    "previous": "proposed_not_uploaded",
+    "current": "published",
+    "basis": "release_checkpoints.json#/checkpoint_groups/alignment240-best",
+    "scientific_numbers_unchanged": true
   }
 }

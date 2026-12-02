@@ -610,7 +610,7 @@
           "epoch": 237,
           "kind": "BEST",
           "proposed_asset": "student-alignment240-A-cropmix-seed42-BEST.pt",
-          "replay_asset_state": "proposed_not_uploaded"
+          "replay_asset_state": "published"
         },
         "records": {
           "config": {
@@ -1454,7 +1454,7 @@
           "epoch": 240,
           "kind": "BEST",
           "proposed_asset": "student-alignment240-A-cropmix-seed17-BEST.pt",
-          "replay_asset_state": "proposed_not_uploaded"
+          "replay_asset_state": "published"
         },
         "records": {
           "config": {
@@ -2298,7 +2298,7 @@
           "epoch": 225,
           "kind": "BEST",
           "proposed_asset": "student-alignment240-A-cropmix-seed73-BEST.pt",
-          "replay_asset_state": "proposed_not_uploaded"
+          "replay_asset_state": "published"
         },
         "records": {
           "config": {

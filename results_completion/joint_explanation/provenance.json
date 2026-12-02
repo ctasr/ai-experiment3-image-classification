@@ -1,0 +1,268 @@
+{
+  "kind": "derived_sanitized_J_delivery_provenance",
+  "not_original_file": true,
+  "original_inputs": [
+    {
+      "logical_id": "original_J/plan.json",
+      "sha256": "2c98eb3c0728b9c07e9a1847c1dcb923717a3ef1514a10f5b476e068c8b05730"
+    },
+    {
+      "logical_id": "original_J/engine.py",
+      "sha256": "6fea549bc468e39c01b5cbe542704f5755b168f567bcf00c858561cdb5ab7576"
+    },
+    {
+      "logical_id": "original_J/preflight.py",
+      "sha256": "f58e85eb5bfb3b1aba27cc10cde0a5d1da8fa5894b50c46541e4bde2a67bf33b"
+    },
+    {
+      "logical_id": "original_J/analysis.py",
+      "sha256": "80d67d5f20c8c7f2a1b7146809c6ade1e0f225520f99e3971bfda4f91c1b9337"
+    },
+    {
+      "logical_id": "original_J/figures.py",
+      "sha256": "de18bf302d3230771ed0a1b2dfce2c8018bd2f5c31983e99d12018c8bcbf7b13"
+    },
+    {
+      "logical_id": "original_J/derived/summary.json",
+      "sha256": "b1d6d74511301a4059b4a91172ab21c53d8ebd6d440162ab80f68eb00dfdfeee"
+    },
+    {
+      "logical_id": "original_J/derived/paired_contrasts.csv",
+      "sha256": "849caafd7a6a2205f1e1f70f36dc7301149ec9a2bdf02e4bd307e0a00daeeb94"
+    },
+    {
+      "logical_id": "original_J/verification.json",
+      "sha256": "b056f5e86264434edde4693544b549b7cd88bbf6c26ae6aab2c7cca36bece88b"
+    },
+    {
+      "logical_id": "original_J/output/provenance.json",
+      "sha256": "223987adb9969b6aa326923068e3422f997b77e7378ac30463f7e0dee91b0fc9"
+    },
+    {
+      "logical_id": "original_J/output/seed42.json",
+      "sha256": "1a000adcb489a1fc0c9ffa272d96ee8efea51ceff80b610f8c1400db4c76074e"
+    },
+    {
+      "logical_id": "original_J/output/seed17.json",
+      "sha256": "b27e8f3ad80c11ebb0b7846babc42dd6401c0a37b7b5fd91190376204deed6ac"
+    },
+    {
+      "logical_id": "original_J/output/seed73.json",
+      "sha256": "49708ad8ce05197ae8e962255d43da825d03fb6495414508010240c52205f6d7"
+    }
+  ],
+  "original_logical_identifiers_are_not_shipped_machine_paths": true,
+  "summary_transformations": "Preserve every original numeric field and gate; replace machine paths with logical IDs; append original verification scope and recorded position counts.",
+  "original_summary_json_pointer": "/",
+  "all_original_summary_numeric_fields_unchanged": true,
+  "same_window_count_source_pointers": {
+    "42": "original_J/output/seed42.json#/compute/same_position_counts/joint__branch_relu_sum",
+    "17": "original_J/output/seed17.json#/compute/same_position_counts/joint__branch_relu_sum",
+    "73": "original_J/output/seed73.json#/compute/same_position_counts/joint__branch_relu_sum"
+  },
+  "full_old_q_scope_source_pointer": "original_J/verification.json#/formal_seed_audits",
+  "byte_preserved": [
+    {
+      "path": "paired_contrasts.csv",
+      "sha256": "849caafd7a6a2205f1e1f70f36dc7301149ec9a2bdf02e4bd307e0a00daeeb94",
+      "bytes": 993429
+    }
+  ],
+  "portable_source_sha256": {
+    "__init__.py": "903c84b1dda00b9670fb0b33bc44df0ebfc12455bb75711cdab8ee97e10a3d08",
+    "run.py": "6f28ca54826f239f07b26e5261bc3c1e4ed1433733c895bf12e039654624fe16",
+    "analysis.py": "4b067d1c0ad07e086c1142d731e1653d530fe0521c375dec5961f83efc156a55"
+  },
+  "numerical_function_origins": [
+    {
+      "original_file": "original_J/engine.py",
+      "function": "method_windows",
+      "original_function_sha256": "59d20fe810cebefc0b5f1f8fe476ceb7f8c849d295463a0ff118f81bd78fd385",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/engine.py",
+      "function": "masked_stack",
+      "original_function_sha256": "4375158101b056d95cf44229f91175c5e9af1705d83216528a166674748951e9",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/engine.py",
+      "function": "mapped_raw",
+      "original_function_sha256": "669613eeded855faddc6a6c48969682580b9750cf3ced361ca9f3004d8ab4d02",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/engine.py",
+      "function": "equal_position_check",
+      "original_function_sha256": "54a733aa86d71482c53349fb151e0df96b0ede8e57990e52a59a1f37db97f5f0",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/engine.py",
+      "function": "infer_positions",
+      "original_function_sha256": "5c2588782a06c7ff7b743e23531493e6a926a209d9caa47381f6b2e40e2edb35",
+      "adaptation": "infer_positions routes rng_digest within the package; numeric body retained"
+    },
+    {
+      "original_file": "original_J/preflight.py",
+      "function": "rng_digest",
+      "original_function_sha256": "a78efd38bd9a641bdf12dafa5db53f8298444e5d27900eced4c68a6ac85fc59b",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/preflight.py",
+      "function": "preserve_rng",
+      "original_function_sha256": "65551a6dc6fbcc2bf1d600f3312c6380755f3dd2e88cf850432b23900b53c186",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/analysis.py",
+      "function": "stratified_bootstrap_means",
+      "original_function_sha256": "37e6964f38106a913e9d227b28b74fcc674fdbdf873b3b59c4bbe4f6cc012cb6",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/analysis.py",
+      "function": "_sign_counts",
+      "original_function_sha256": "bdd3965dff69de556e587830b8604383e9a430211bce3dad4fc44454f7c0e66c",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/analysis.py",
+      "function": "_interval",
+      "original_function_sha256": "48d60b61da7f8ecff5a95e8a5789a1c091c0648d09ceb40ad5c5783f795d3de7",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/analysis.py",
+      "function": "compute_statistics",
+      "original_function_sha256": "0aae37e2980c508dd035ca189e880dd202de80a257bc03befca29475ddefac8a",
+      "adaptation": "function body retained"
+    },
+    {
+      "original_file": "original_J/analysis.py",
+      "function": "write_derived",
+      "original_function_sha256": "797489bd17e67ea1aaa95aa691d7d162e12b4ae46ff3b81142a6ac51b8a01098",
+      "adaptation": "function body retained"
+    }
+  ],
+  "existing_module_reuse": [
+    {
+      "path": "contributions/full_explanation/protocol.py",
+      "sha256": "a3c2d3c02a5bd544f17a34c36d2a32c9a679083af87ba750433c828933f573a6"
+    },
+    {
+      "path": "contributions/full_explanation/engine.py",
+      "sha256": "004d32071f10e329d6a562948391f1a586a0642042e48c4eaace6f353c40b0ca"
+    },
+    {
+      "path": "contributions/full_explanation/legacy_math.py",
+      "sha256": "87fbcdb8d19bba98f9e2710f7c78733831f796cd154fbd9dbc59ad2cd35cb63d"
+    },
+    {
+      "path": "contributions/full_explanation/provenance.json",
+      "sha256": "cb60c0d2ea2e5d82133860c37485cae73452e46570db36567708f677a18a47ab"
+    }
+  ],
+  "fixed_B_weights_from_existing_release": [
+    {
+      "seed": 42,
+      "sha256": "f96cb7c7d2c1f4e746fc519d489ca2295efaefb5c81730a84cba2488513e9327"
+    },
+    {
+      "seed": 17,
+      "sha256": "9053ad0244629f92a3864121a2c2bf2e032ba5dcfae3c11691fbb932fc23c019"
+    },
+    {
+      "seed": 73,
+      "sha256": "0e8bfef3c87a35772a3fcbc1caea670217fae508dccba2a4d9cc3be58540a717"
+    }
+  ],
+  "original_checkpoint_Source12_identity_not_relabelled_as_new_wrapper": true,
+  "verification_boundaries": {
+    "prespecified_comparative_gate_passed": false,
+    "first32_old_q_bridge_passed": true,
+    "all5000_old_q_bridge_passed": false,
+    "matched_new_layout_and_shared_clean_cancellation_retained": true
+  },
+  "delivery_files": [
+    {
+      "path": "contributions/joint_explanation/__init__.py",
+      "sha256": "903c84b1dda00b9670fb0b33bc44df0ebfc12455bb75711cdab8ee97e10a3d08",
+      "bytes": 71
+    },
+    {
+      "path": "contributions/joint_explanation/analysis.py",
+      "sha256": "4b067d1c0ad07e086c1142d731e1653d530fe0521c375dec5961f83efc156a55",
+      "bytes": 20727
+    },
+    {
+      "path": "contributions/joint_explanation/README.md",
+      "sha256": "e4779b0c18f8c12a452f30a3ab8c370fd8353cd9b0848d2fc8bce87252a3af3c",
+      "bytes": 4006
+    },
+    {
+      "path": "contributions/joint_explanation/run.py",
+      "sha256": "6f28ca54826f239f07b26e5261bc3c1e4ed1433733c895bf12e039654624fe16",
+      "bytes": 24065
+    },
+    {
+      "path": "results_completion/joint_explanation/figures/joint_explanation_fixed_comparison.png",
+      "sha256": "297604f9056cdc0a50c778632667ecd2ce01b36b5807eda9afd644defbdacb3e",
+      "bytes": 267889
+    },
+    {
+      "path": "results_completion/joint_explanation/paired_contrasts.csv",
+      "sha256": "849caafd7a6a2205f1e1f70f36dc7301149ec9a2bdf02e4bd307e0a00daeeb94",
+      "bytes": 993429
+    },
+    {
+      "path": "results_completion/joint_explanation/summary.json",
+      "sha256": "2672bb8c7069bd95dfac541498f02f811a39cf645521fe40db8b64e3cf66a1ba",
+      "bytes": 19467
+    }
+  ],
+  "presentation_only_figure_derivation": {
+    "path": "figures/joint_explanation_fixed_comparison.png",
+    "original_figure_sha256": "03382a082a813611cbec07bcc41e633ef0438b0d287c8593ecfd6937e9338824",
+    "original_plot_source_sha256": "de18bf302d3230771ed0a1b2dfce2c8018bd2f5c31983e99d12018c8bcbf7b13",
+    "original_summary_sha256": "b1d6d74511301a4059b4a91172ab21c53d8ebd6d440162ab80f68eb00dfdfeee",
+    "changed_labels": {
+      "B  各种子差值（均完整保留）": "B  各种子差值",
+      "未通过预设条件门槛（保留实际结果）": "未通过预设条件门槛"
+    },
+    "all_numeric_points_intervals_axes_and_scientific_text_unchanged": true,
+    "original_figure_retained_unchanged": true,
+    "sha256": "297604f9056cdc0a50c778632667ecd2ce01b36b5807eda9afd644defbdacb3e",
+    "bytes": 267889
+  },
+  "new_scientific_training_runs_for_packaging": 0,
+  "new_official_or_external_tests_for_packaging": 0,
+  "portable_GPU_entry_QA": {
+    "state": "passed",
+    "first_images_per_seed": 32,
+    "forward_images": 594,
+    "new_clean_forward_images": 0,
+    "full5000_CNN_reproduction": false,
+    "all5000_joint_windows_equal_original": true,
+    "joint_branch_same_window_counts_reconstructed": {
+      "42": 4991,
+      "17": 4966,
+      "73": 4952
+    },
+    "old_probability_bridge_scope": "fixed first32 per seed, absolute tolerance2e-6; no full5000 old-probability equivalence claim",
+    "first32_old_q_max_abs_by_seed": {
+      "42": 1.1473894119262695e-06,
+      "17": 3.5762786865234375e-07,
+      "73": 1.2218952178955078e-06
+    },
+    "weights_BN_gradients_modes_and_RNG_preserved": true,
+    "numerical_source_sha256": {
+      "__init__.py": "903c84b1dda00b9670fb0b33bc44df0ebfc12455bb75711cdab8ee97e10a3d08",
+      "run.py": "6f28ca54826f239f07b26e5261bc3c1e4ed1433733c895bf12e039654624fe16",
+      "analysis.py": "4b067d1c0ad07e086c1142d731e1653d530fe0521c375dec5961f83efc156a55"
+    },
+    "private_QA_receipt_sha256": "74fcccb26fd55251f88581f0d49905e8870cd31f0254b972b838e0bf82309a98"
+  }
+}
