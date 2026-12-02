@@ -2,9 +2,12 @@
 
 比较自建CNN与残差网络，研究数据增强、教师目标对齐和损失设计。固定训练/验证划分为45000/5000张，测试使用官方10000张。主成绩为96.71%（三种子均值，样本标准差0.12个百分点），来自原KL宽48模型完整240轮的验证BEST权重，以及原图与水平翻转图的概率平均。损失与解释研究分别评价，不叠加到该成绩。
 
+既有结果可从下表“主要结果”进入。源码核对使用`python download_checkpoints.py --verify-sources`，无需训练或下载权重。验证、测试重放及从头训练的命令见下文。
+
 | 内容 | 入口 |
 |---|---|
-| 模型、训练与数据 | [models.py](models.py)、[train.py](train.py)、[data.py](data.py) |
+| 基础模型、训练循环与数据 | [models.py](models.py)、[train.py](train.py)、[data.py](data.py) |
+| 主方案训练与评估 | [horizon_study/train.py](horizon_study/train.py)、[evaluate_release.py](evaluate_release.py) |
 | 教师目标与实际输入对齐 | [宽32、160轮](contributions/alignment/README.md) · [宽48、240轮](contributions/alignment240/README.md) · [结果](results_completion/alignment240/summary.json) · [图](results_completion/alignment240/figures/01_paired_validation.png) |
 | 双来源损失比较 | [运行说明](contributions/weighted_loss/README.md) · [结果](results_completion/mass/summary.json) · [图](results_completion/mass/figures/04_per_class_and_paired_intervals.png) |
 | 两视图解释与遮挡 | [随机窗对照](contributions/full_explanation/README.md) · [解释方法对照](contributions/joint_explanation/README.md) · [结果](results_completion/joint_explanation/summary.json) · [图](results_completion/joint_explanation/figures/joint_explanation_fixed_comparison.png) |
@@ -47,7 +50,6 @@ foreach ($seed in 42,17,73) {
 ```powershell
 python download_checkpoints.py --group alignment-best
 python download_checkpoints.py --references-only --data-dir data
-python download_checkpoints.py --verify-sources
 ```
 
 可选组：`alignment-best`、`alignment240-best`、`kl-last`、`weighted-last`、`budget-best`、`confidence-mass`、`references`。组名、种子、BEST/LAST端点和来源见`release_checkpoints.json`。种子42解释参考由无像素资产和本地训练数据重建，完整SHA必须等于原缓存。
