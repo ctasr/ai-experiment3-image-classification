@@ -21,14 +21,24 @@
 
 `configs*/`保存独立配置，`results*/`保存指标及来源，`runs/`保存逐轮记录，`data/`保存固定划分与归一化统计，`provenance/`保存历史源码字节副本，`tests/`保存评估计算测试。
 
-[主模型训练过程](report_work/assets/five_page_curves.png)记录种子42完整240轮的CutMix面积加权训练命中率、混合CE和KL。
-[官方测试混淆矩阵与误例](report_work/assets/five_page_errors.png)对应种子42验证选定的BEST权重、原图与水平翻转概率平均，以及官方10000张测试图。
+## 报告图表
+
+下列展示图与当前报告一致，原始指标保留在对应结果文件中。
+
+| 图表 | 原始数据 |
+|---|---|
+| [图1 增强策略对照](report_work/assets/01_augmentation.png) | [三种子BEST结果](results_completion/controlled/summary.json) |
+| [图2 原图训练与验证曲线](report_work/assets/02_training_curves.png) | [种子42完整240轮记录](results_completion/clean/clean_curve_metrics.csv) |
+| [图3 测试混淆矩阵与固定错例](report_work/assets/03_confusion_errors.png) | [种子42两视图测试结果](results_horizon_prediction/results.json) |
+| [图4 两视图解释与遮挡样例](report_work/assets/04_explanation.png) | [固定样例数据](results_two_view_extension/interpretability.json)、[样例选择规则](results_completion/explanation/summary.json) |
 
 ## 运行
 
 参考环境为Python3.12、PyTorch2.9.1+cu128和torchvision0.24.1。依赖见[requirements.txt](requirements.txt)。
 
 ```powershell
+git clone https://github.com/ctasr/ai-experiment3-image-classification.git
+cd ai-experiment3-image-classification
 python -m pip install -r requirements.txt
 python prepare_data.py
 python download_checkpoints.py
