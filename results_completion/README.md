@@ -8,8 +8,6 @@
 | 损失与显式系数对照 | [结果](mass/summary.json) | [图表](mass/figures/) |
 | 联合解释与随机遮挡 | [结果](explanation/summary.json) | [图表](explanation/figures/) |
 | 解释方法固定对照 | [结果](joint_explanation/summary.json) | [图表](joint_explanation/figures/joint_explanation_fixed_comparison.png) |
-| 第二划分确认 | [结果](crosssplit/summary.json) | [图表](crosssplit/figures/) |
-| 固定外部确认 | [结果](external/summary.json) | [图表](external/figures/) |
 
 [逐轮记录与配置索引](cases.json) · [损失测试结果与指标精度](weighted_precision.json)
 
@@ -31,18 +29,6 @@ python -m contributions.full_explanation.presentation --output-dir outputs/expla
 
 ```powershell
 python results_completion/render_mass_cost.py --summary results_completion/mass/summary.json --manifest results_completion/manifest.json --output outputs/06_cost_and_seed_effects.png
-```
-
-外部固定对照区间图：
-
-```powershell
-python results_completion/render_external_intervals.py --summary results_completion/external/summary.json --summary-sha256 be7706976280752efc2fe498acc43d39cb1178bb32d80c582c58bf5601befa78 --output-dir outputs/external_intervals
-```
-
-第二划分图：
-
-```powershell
-python results_completion/render_crosssplit.py --payload results_completion/crosssplit/data_payload.json --payload-sha256 e3f3b1403518ee2da0ba18d5daefc52adfa29d9d3dd47c1c14f9a9484b76b9e2 --output-dir outputs/crosssplit_presentation
 ```
 
 增强与架构拟合图：

@@ -1,10 +1,8 @@
 {
   "kind": "public_new_results_provenance_manifest",
   "raw_results_never_replaced_or_merged": true,
-  "original_case_count": 36,
   "metric_dictionary": {
     "mass.paired_contrasts.*_NLL": "FP64 descriptive NLL from stored BF16-network logits, nats; not native BF16 batch-mean CE",
-    "crosssplit.conditional_paired_intervals.CE_per_image": "Float64 average of stored FP32 per-image hardCE; native batch-mean CE is reported separately",
     "controlled.history": "Original history column names retained; LS validation loss is not automatically hardCE",
     "weighted_precision": "Historical official10k nativeCE point=-0.006767236328125009 has no copied95%CI; FP64 NLL point=-0.006769871820086836, its own95%CI only"
   },
@@ -109,46 +107,6 @@
         "new_official_or_external_test"
       ],
       "root_review_sha256": "a93a86f9d7e0428223c348d7014f3d0b50b579c1204d6c11fefa09a6f12723ba"
-    },
-    {
-      "id": "crosssplit",
-      "frozen_plan_sha256": "7f66dfc1b9f61355ec09a0d7f3befd7dab9b53cd00c70e7862ab7c46d099ee7f",
-      "original_summary_sha256": "4df1b9d22200d3210dcfc2704bbfed487762f31cc70ed8399c47e5ef9cd6c6aa",
-      "selected_fields": [
-        "rows",
-        "mean_accuracy_delta_pp",
-        "mean_native_CE_delta",
-        "native_CE_delta_sampleSD",
-        "conditional_paired_intervals",
-        "identities",
-        "class_names",
-        "per_class_accuracy_by_case",
-        "descriptive_error_examples",
-        "source_ids_and_labels_identical_all6",
-        "native_CE_vs_per_image_CE_rounding_kept_separate",
-        "all_results_retained_no_score_gate",
-        "new_partition_erases_historical_exposure",
-        "official_test_read"
-      ],
-      "root_review_sha256": "a3a350b6c2f3f6f1fc7a3eeb50220d7348980d9b7ea57566a2a78d198d9c7e31"
-    },
-    {
-      "id": "external",
-      "frozen_plan_sha256": "c4eb8130a5e1fb84f8d5b171e0b6a05c3dc2d82994f8b74de3c8979d2d115901",
-      "original_summary_sha256": "daa50421606f6626dcadb7c37967266373af71b9573614982dce74c48d150345",
-      "selected_fields": [
-        "populations",
-        "fixed_contrasts",
-        "overlap",
-        "bootstrap_repetitions",
-        "bootstrap_seed",
-        "training_seeds",
-        "interval_scope",
-        "all_24_seed_policy_rows_retained",
-        "all_fixed_results_retained",
-        "no_new_model_policy_or_development_choice_from_external_outcomes"
-      ],
-      "root_review_sha256": "ee0e0035fd062609290df557c3a22a947a1860176206177e21910e17b85c6e1c"
     },
     {
       "id": "alignment240",
@@ -603,204 +561,6 @@
       "reading_entry": false
     },
     {
-      "destination": "results_completion/crosssplit/summary.json",
-      "sha256": "26bc348bb0ea4a7dca2bd03ad75dc2583e2091d00749912147d89d33e61a88ee",
-      "bytes": 16440,
-      "role": "explicitly_derived_scientific_summary",
-      "original_source_sha256": "4df1b9d22200d3210dcfc2704bbfed487762f31cc70ed8399c47e5ef9cd6c6aa",
-      "selected_fields": [
-        "rows",
-        "mean_accuracy_delta_pp",
-        "mean_native_CE_delta",
-        "native_CE_delta_sampleSD",
-        "conditional_paired_intervals",
-        "identities",
-        "class_names",
-        "per_class_accuracy_by_case",
-        "descriptive_error_examples",
-        "source_ids_and_labels_identical_all6",
-        "native_CE_vs_per_image_CE_rounding_kept_separate",
-        "all_results_retained_no_score_gate",
-        "new_partition_erases_historical_exposure",
-        "official_test_read"
-      ],
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/crosssplit/figures/curves_fit_cost.png",
-      "sha256": "7bcd4d5e1fd55165cdcb79dcaa58d36f27cd7d04c85ed07711eadf47dd28400e",
-      "bytes": 265883,
-      "role": "reviewed_presentation_derivative_PNG_bytes",
-      "original_source_sha256": "8f0925b5f823108b5b2f559e000580d9419515e7c01b797ff63ab008ff4f079a",
-      "selected_fields": null,
-      "reading_entry": false,
-      "presentation_provenance": {
-        "kind": "reviewed_crosssplit_presentation_v1",
-        "source_summary_sha256": "4df1b9d22200d3210dcfc2704bbfed487762f31cc70ed8399c47e5ef9cd6c6aa",
-        "original_figure_sha256": {
-          "paired_deltas.png": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-          "curves_fit_cost.png": "8f0925b5f823108b5b2f559e000580d9419515e7c01b797ff63ab008ff4f079a",
-          "six_confusion_matrices.png": "a0046237fc1bd9b0183acddef8d5255932b6ec65d3d8c4711e0c650972423168"
-        },
-        "selected_figure_sha256": {
-          "paired_deltas.png": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-          "curves_fit_cost.png": "7bcd4d5e1fd55165cdcb79dcaa58d36f27cd7d04c85ed07711eadf47dd28400e",
-          "six_confusion_matrices.png": "c58303001251bac7a36c2a10b27e2e516bcb558778f9fd88cb8b80ca18431639"
-        },
-        "renderer_sha256": "a3a64cba06bb34dba523d050ec5cac4ccdb26ee4b18cf062b944fbb224486f40",
-        "numeric_payload_sha256": "e3f3b1403518ee2da0ba18d5daefc52adfa29d9d3dd47c1c14f9a9484b76b9e2",
-        "numeric_payload_canonical_sha256": "575ab3d1fcb2b21be220ed3d25c1b2b17a3f4d9d8a22d72e3166d033a172214f",
-        "root_visual_review_sha256": "a3a350b6c2f3f6f1fc7a3eeb50220d7348980d9b7ea57566a2a78d198d9c7e31",
-        "presentation_profile_sha256": "142455c26460865858ea1a49b20b69f99ed1623bff5ecbe223e7f8e3e2c4120d",
-        "actual_root_visual_accepted": true,
-        "public_numeric_payload": "results_completion/crosssplit/data_payload.json",
-        "public_CPU_entry": "results_completion/render_crosssplit.py",
-        "changes": {
-          "curves_fit_cost.png": "成本图例移至绘图区外",
-          "six_confusion_matrices.png": "按原顺序标注中文类别"
-        },
-        "crosssplit_scientific_figures": 3,
-        "new_presentation_versions": 2,
-        "scientific_values_changed": false
-      }
-    },
-    {
-      "destination": "results_completion/crosssplit/figures/paired_deltas.png",
-      "sha256": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-      "bytes": 81304,
-      "role": "actual_original_scientific_PNG_bytes",
-      "original_source_sha256": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/crosssplit/figures/six_confusion_matrices.png",
-      "sha256": "c58303001251bac7a36c2a10b27e2e516bcb558778f9fd88cb8b80ca18431639",
-      "bytes": 216875,
-      "role": "reviewed_presentation_derivative_PNG_bytes",
-      "original_source_sha256": "a0046237fc1bd9b0183acddef8d5255932b6ec65d3d8c4711e0c650972423168",
-      "selected_fields": null,
-      "reading_entry": false,
-      "presentation_provenance": {
-        "kind": "reviewed_crosssplit_presentation_v1",
-        "source_summary_sha256": "4df1b9d22200d3210dcfc2704bbfed487762f31cc70ed8399c47e5ef9cd6c6aa",
-        "original_figure_sha256": {
-          "paired_deltas.png": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-          "curves_fit_cost.png": "8f0925b5f823108b5b2f559e000580d9419515e7c01b797ff63ab008ff4f079a",
-          "six_confusion_matrices.png": "a0046237fc1bd9b0183acddef8d5255932b6ec65d3d8c4711e0c650972423168"
-        },
-        "selected_figure_sha256": {
-          "paired_deltas.png": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-          "curves_fit_cost.png": "7bcd4d5e1fd55165cdcb79dcaa58d36f27cd7d04c85ed07711eadf47dd28400e",
-          "six_confusion_matrices.png": "c58303001251bac7a36c2a10b27e2e516bcb558778f9fd88cb8b80ca18431639"
-        },
-        "renderer_sha256": "a3a64cba06bb34dba523d050ec5cac4ccdb26ee4b18cf062b944fbb224486f40",
-        "numeric_payload_sha256": "e3f3b1403518ee2da0ba18d5daefc52adfa29d9d3dd47c1c14f9a9484b76b9e2",
-        "numeric_payload_canonical_sha256": "575ab3d1fcb2b21be220ed3d25c1b2b17a3f4d9d8a22d72e3166d033a172214f",
-        "root_visual_review_sha256": "a3a350b6c2f3f6f1fc7a3eeb50220d7348980d9b7ea57566a2a78d198d9c7e31",
-        "presentation_profile_sha256": "142455c26460865858ea1a49b20b69f99ed1623bff5ecbe223e7f8e3e2c4120d",
-        "actual_root_visual_accepted": true,
-        "public_numeric_payload": "results_completion/crosssplit/data_payload.json",
-        "public_CPU_entry": "results_completion/render_crosssplit.py",
-        "changes": {
-          "curves_fit_cost.png": "成本图例移至绘图区外",
-          "six_confusion_matrices.png": "按原顺序标注中文类别"
-        },
-        "crosssplit_scientific_figures": 3,
-        "new_presentation_versions": 2,
-        "scientific_values_changed": false
-      }
-    },
-    {
-      "destination": "results_completion/external/summary.json",
-      "sha256": "be7706976280752efc2fe498acc43d39cb1178bb32d80c582c58bf5601befa78",
-      "bytes": 330743,
-      "role": "explicitly_derived_scientific_summary",
-      "original_source_sha256": "daa50421606f6626dcadb7c37967266373af71b9573614982dce74c48d150345",
-      "selected_fields": [
-        "populations",
-        "fixed_contrasts",
-        "overlap",
-        "bootstrap_repetitions",
-        "bootstrap_seed",
-        "training_seeds",
-        "interval_scope",
-        "all_24_seed_policy_rows_retained",
-        "all_fixed_results_retained",
-        "no_new_model_policy_or_development_choice_from_external_outcomes"
-      ],
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/external/figures/01_fixed_metrics.png",
-      "sha256": "77bff526651e0af344e28a65df813ab55af58a86b5b28e395dfed4ac9706bf2a",
-      "bytes": 82563,
-      "role": "actual_original_scientific_PNG_bytes",
-      "original_source_sha256": "77bff526651e0af344e28a65df813ab55af58a86b5b28e395dfed4ac9706bf2a",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/external/figures/02_fixed_paired_intervals.png",
-      "sha256": "b46faad678ccac58751e7d20b00df7eedc84fb7df11021fbd3096554f72e4c64",
-      "bytes": 136754,
-      "role": "reviewed_presentation_derivative_PNG_bytes",
-      "original_source_sha256": "6032ea8dbd26712fa912141c9c32d3ad9450991587b4b225d2888ccc3210832d",
-      "selected_fields": null,
-      "reading_entry": false,
-      "presentation_provenance": {
-        "kind": "reviewed_external_interval_titles_v1",
-        "source_analysis_sha256": "daa50421606f6626dcadb7c37967266373af71b9573614982dce74c48d150345",
-        "fixed_contrasts_canonical_sha256": "3d2f09c4e30d448d67533b01699f1bc8618d3a1de2713a2576f805ccf58ab443",
-        "original_figure_sha256": "6032ea8dbd26712fa912141c9c32d3ad9450991587b4b225d2888ccc3210832d",
-        "selected_figure_sha256": {
-          "01_fixed_metrics.png": "77bff526651e0af344e28a65df813ab55af58a86b5b28e395dfed4ac9706bf2a",
-          "02_fixed_paired_intervals.png": "b46faad678ccac58751e7d20b00df7eedc84fb7df11021fbd3096554f72e4c64",
-          "03_confusion_per_class.png": "e352ab19942c8c925a2d6ab4ffe1b73eab7161ea6c6f999720d9d8aa97e91447",
-          "04_fixed_errors.png": "5f748eee45184c3f9bf3e9b975b8ffb3e347b8b0d7519636c6d3623435afef95",
-          "05_overlap_disclosure.png": "466b02efd2685c91c47591600f34086025ded49beb56a22ad8d0b3cd89a04562"
-        },
-        "renderer_sha256": "edc91f7232be454e9c2bba51160b0b64db9beb7db20b5188e078c1f254d4ec92",
-        "presentation_profile_sha256": "01525273c7209ad73ca48f3dafc148b1c2a96a4d91e0300892ca7dc4b736bb1f",
-        "root_visual_scientific_review_sha256": "ee0e0035fd062609290df557c3a22a947a1860176206177e21910e17b85c6e1c",
-        "actual_root_visual_accepted": true,
-        "public_CPU_entry": "results_completion/render_external_intervals.py",
-        "public_summary_input": "results_completion/external/summary.json",
-        "change": "四个面板标题明确为准确率差或NLL差，六项相减方向及全部点值和区间不变",
-        "external_scientific_figures": 5,
-        "new_presentation_versions": 1,
-        "new_payload_files": 0,
-        "scientific_values_changed": false
-      }
-    },
-    {
-      "destination": "results_completion/external/figures/03_confusion_per_class.png",
-      "sha256": "e352ab19942c8c925a2d6ab4ffe1b73eab7161ea6c6f999720d9d8aa97e91447",
-      "bytes": 122642,
-      "role": "actual_original_scientific_PNG_bytes",
-      "original_source_sha256": "e352ab19942c8c925a2d6ab4ffe1b73eab7161ea6c6f999720d9d8aa97e91447",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/external/figures/04_fixed_errors.png",
-      "sha256": "5f748eee45184c3f9bf3e9b975b8ffb3e347b8b0d7519636c6d3623435afef95",
-      "bytes": 88857,
-      "role": "actual_original_scientific_PNG_bytes",
-      "original_source_sha256": "5f748eee45184c3f9bf3e9b975b8ffb3e347b8b0d7519636c6d3623435afef95",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/external/figures/05_overlap_disclosure.png",
-      "sha256": "466b02efd2685c91c47591600f34086025ded49beb56a22ad8d0b3cd89a04562",
-      "bytes": 57164,
-      "role": "actual_original_scientific_PNG_bytes",
-      "original_source_sha256": "466b02efd2685c91c47591600f34086025ded49beb56a22ad8d0b3cd89a04562",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
       "destination": "results_completion/history/controlled_wide_confirm1.csv",
       "sha256": "34481fc05f10e682148f16091dc42c56a00a092d7f073081363f7a669c098277",
       "bytes": 24800,
@@ -1044,78 +804,6 @@
       "reading_entry": false
     },
     {
-      "destination": "results_completion/history/crosssplit_teacher_cutmix__main.csv",
-      "sha256": "36c01b7e30cb601e40816bbac11222f65fd7dd2b2f6ca0d66d6f3493fb446304",
-      "bytes": 24631,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "36c01b7e30cb601e40816bbac11222f65fd7dd2b2f6ca0d66d6f3493fb446304",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/history/crosssplit_teacher_transfer__main.csv",
-      "sha256": "d2d5c47dd930f32cc45642a3d4b9645370355be5dc338718b57b00eb0124a64e",
-      "bytes": 9617,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "d2d5c47dd930f32cc45642a3d4b9645370355be5dc338718b57b00eb0124a64e",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/history/crosssplit_student_original_42__main.csv",
-      "sha256": "d29ef25169aca34bf7c5042c952b06bd2440c7923afd9292a2976ffc85a292fd",
-      "bytes": 41905,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "d29ef25169aca34bf7c5042c952b06bd2440c7923afd9292a2976ffc85a292fd",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/history/crosssplit_student_weighted_single_42__main.csv",
-      "sha256": "2ea82794ae63f98e5416ac4e5ebbc481e5872c02f67e3ecf57d3343bfe98396f",
-      "bytes": 41962,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "2ea82794ae63f98e5416ac4e5ebbc481e5872c02f67e3ecf57d3343bfe98396f",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/history/crosssplit_student_original_17__main.csv",
-      "sha256": "c05851b7bc7444b19d5d871391c0ee1206920a89fefb771446175a8379c73188",
-      "bytes": 41838,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "c05851b7bc7444b19d5d871391c0ee1206920a89fefb771446175a8379c73188",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/history/crosssplit_student_weighted_single_17__main.csv",
-      "sha256": "d8a8c337ec4c94ddfb5e229b5a2047cf3b7d722280970d4630c357e01c98ef68",
-      "bytes": 41939,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "d8a8c337ec4c94ddfb5e229b5a2047cf3b7d722280970d4630c357e01c98ef68",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/history/crosssplit_student_original_73__main.csv",
-      "sha256": "ae983cba8613cb9d7b9eddce92cc773c9a84fa5e7041c30396aada7e49dd3af5",
-      "bytes": 42050,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "ae983cba8613cb9d7b9eddce92cc773c9a84fa5e7041c30396aada7e49dd3af5",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/history/crosssplit_student_weighted_single_73__main.csv",
-      "sha256": "49e76ea7e8f1d5c0591abc8d1b3a4dc2739fb625ca9497586c41e36e3a960d7d",
-      "bytes": 41925,
-      "role": "exact_original_history_CSV",
-      "original_source_sha256": "49e76ea7e8f1d5c0591abc8d1b3a4dc2739fb625ca9497586c41e36e3a960d7d",
-      "selected_fields": null,
-      "reading_entry": false
-    },
-    {
       "destination": "results_completion/history/clean_curve_replay_seed42.csv",
       "sha256": "05ea74cb6c8f983f475f8b13794b56139908e6ae96c32d4fc844154decceae76",
       "bytes": 42064,
@@ -1126,8 +814,8 @@
     },
     {
       "destination": "results_completion/cases.json",
-      "sha256": "4487179576a9290d2513aa87f9c08872249bf91bb76c37bacfe2cba8d9172e9d",
-      "bytes": 122535,
+      "sha256": "61f3d0f45794273f06a624091c32d24239845e760ce58e99d9d07b5842c60288",
+      "bytes": 103340,
       "role": "derived_case_config_result_index",
       "original_source_sha256": null,
       "selected_fields": null,
@@ -1200,8 +888,8 @@
     },
     {
       "destination": "results_completion/README.md",
-      "sha256": "61cb10125a082b906b87d2ec56dea5d34130a7fba09b9fc2f609ef0309b102cb",
-      "bytes": 2818,
+      "sha256": "fa9ac19e0a9d46813a291be141921c37e693604338506b180afca83cb01b864d",
+      "bytes": 2077,
       "role": "short_scientific_reading_entry",
       "original_source_sha256": null,
       "selected_fields": null,
@@ -1219,27 +907,6 @@
       "prefix_sha256": "eb8369172d9c3bb55d4f947ad7b699408c85afcc13a7e65dbe2c391833c15d25",
       "original_plot_block_bytes_exact": true,
       "plot_block_sha256": "5c821f79fcfcc5ab1fb99c131bcb268541621c1b9320bfba4860d40bba84a86e",
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/render_external_intervals.py",
-      "sha256": "edc91f7232be454e9c2bba51160b0b64db9beb7db20b5188e078c1f254d4ec92",
-      "bytes": 7054,
-      "role": "same_byte_pure_CPU_external_interval_renderer",
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/crosssplit/data_payload.json",
-      "sha256": "e3f3b1403518ee2da0ba18d5daefc52adfa29d9d3dd47c1c14f9a9484b76b9e2",
-      "bytes": 125930,
-      "role": "exact_recorded_crosssplit_artist_payload",
-      "reading_entry": false
-    },
-    {
-      "destination": "results_completion/render_crosssplit.py",
-      "sha256": "a3a64cba06bb34dba523d050ec5cac4ccdb26ee4b18cf062b944fbb224486f40",
-      "bytes": 6185,
-      "role": "same_byte_pure_CPU_crosssplit_renderer",
       "reading_entry": false
     },
     {
@@ -1531,59 +1198,6 @@
       "original_other5_figures_unchanged": true,
       "public_CPU_entry": "results_completion/render_mass_cost.py"
     },
-    "external_intervals": {
-      "kind": "reviewed_external_interval_titles_v1",
-      "source_analysis_sha256": "daa50421606f6626dcadb7c37967266373af71b9573614982dce74c48d150345",
-      "fixed_contrasts_canonical_sha256": "3d2f09c4e30d448d67533b01699f1bc8618d3a1de2713a2576f805ccf58ab443",
-      "original_figure_sha256": "6032ea8dbd26712fa912141c9c32d3ad9450991587b4b225d2888ccc3210832d",
-      "selected_figure_sha256": {
-        "01_fixed_metrics.png": "77bff526651e0af344e28a65df813ab55af58a86b5b28e395dfed4ac9706bf2a",
-        "02_fixed_paired_intervals.png": "b46faad678ccac58751e7d20b00df7eedc84fb7df11021fbd3096554f72e4c64",
-        "03_confusion_per_class.png": "e352ab19942c8c925a2d6ab4ffe1b73eab7161ea6c6f999720d9d8aa97e91447",
-        "04_fixed_errors.png": "5f748eee45184c3f9bf3e9b975b8ffb3e347b8b0d7519636c6d3623435afef95",
-        "05_overlap_disclosure.png": "466b02efd2685c91c47591600f34086025ded49beb56a22ad8d0b3cd89a04562"
-      },
-      "renderer_sha256": "edc91f7232be454e9c2bba51160b0b64db9beb7db20b5188e078c1f254d4ec92",
-      "presentation_profile_sha256": "01525273c7209ad73ca48f3dafc148b1c2a96a4d91e0300892ca7dc4b736bb1f",
-      "root_visual_scientific_review_sha256": "ee0e0035fd062609290df557c3a22a947a1860176206177e21910e17b85c6e1c",
-      "actual_root_visual_accepted": true,
-      "public_CPU_entry": "results_completion/render_external_intervals.py",
-      "public_summary_input": "results_completion/external/summary.json",
-      "change": "四个面板标题明确为准确率差或NLL差，六项相减方向及全部点值和区间不变",
-      "external_scientific_figures": 5,
-      "new_presentation_versions": 1,
-      "new_payload_files": 0,
-      "scientific_values_changed": false
-    },
-    "crosssplit": {
-      "kind": "reviewed_crosssplit_presentation_v1",
-      "source_summary_sha256": "4df1b9d22200d3210dcfc2704bbfed487762f31cc70ed8399c47e5ef9cd6c6aa",
-      "original_figure_sha256": {
-        "paired_deltas.png": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-        "curves_fit_cost.png": "8f0925b5f823108b5b2f559e000580d9419515e7c01b797ff63ab008ff4f079a",
-        "six_confusion_matrices.png": "a0046237fc1bd9b0183acddef8d5255932b6ec65d3d8c4711e0c650972423168"
-      },
-      "selected_figure_sha256": {
-        "paired_deltas.png": "04d9eecea5646ec9d0ab2cb66878179b58989e48847c733bac2ce9f11c19cd4f",
-        "curves_fit_cost.png": "7bcd4d5e1fd55165cdcb79dcaa58d36f27cd7d04c85ed07711eadf47dd28400e",
-        "six_confusion_matrices.png": "c58303001251bac7a36c2a10b27e2e516bcb558778f9fd88cb8b80ca18431639"
-      },
-      "renderer_sha256": "a3a64cba06bb34dba523d050ec5cac4ccdb26ee4b18cf062b944fbb224486f40",
-      "numeric_payload_sha256": "e3f3b1403518ee2da0ba18d5daefc52adfa29d9d3dd47c1c14f9a9484b76b9e2",
-      "numeric_payload_canonical_sha256": "575ab3d1fcb2b21be220ed3d25c1b2b17a3f4d9d8a22d72e3166d033a172214f",
-      "root_visual_review_sha256": "a3a350b6c2f3f6f1fc7a3eeb50220d7348980d9b7ea57566a2a78d198d9c7e31",
-      "presentation_profile_sha256": "142455c26460865858ea1a49b20b69f99ed1623bff5ecbe223e7f8e3e2c4120d",
-      "actual_root_visual_accepted": true,
-      "public_numeric_payload": "results_completion/crosssplit/data_payload.json",
-      "public_CPU_entry": "results_completion/render_crosssplit.py",
-      "changes": {
-        "curves_fit_cost.png": "成本图例移至绘图区外",
-        "six_confusion_matrices.png": "按原顺序标注中文类别"
-      },
-      "crosssplit_scientific_figures": 3,
-      "new_presentation_versions": 2,
-      "scientific_values_changed": false
-    },
     "controlled03_06": {
       "kind": "actual_Root_reviewed_controlled03_06_presentation_only",
       "actual_root_visual_accepted": true,
@@ -1659,5 +1273,6 @@
       "native_CE_not_forced_equal_FP64_logit_NLL": true,
       "all24_training_Source6_Source16_cases_and_history_roles_unchanged": true
     }
-  }
+  },
+  "published_case_count": 28
 }
